@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "RGDR: Resource-Grounded Dynamic Rubrics — experiment code, results and SmartLearner testbed"
+version: v1.0-ieee-tlt
+repository-code: "https://github.com/omars7z/smartlearner2"
+# doi: "[ZENODO DOI]"   # uncomment and fill in after Zenodo mints the DOI
+authors:
+  - family-names: "AlTamimi"
+    given-names: "Omar Adel"
+    affiliation: "Jordan University of Science and Technology"
+  - family-names: "Al Nashash"
+    given-names: "Manar Mahmoud"
+    affiliation: "Jordan University of Science and Technology"
+  - family-names: "Atwah"
+    given-names: "Mohammed Hatem Nayef"
+    affiliation: "Jordan University of Science and Technology"
+  - family-names: "Obeidat"
+    given-names: "Rasha"
+    affiliation: "Jordan University of Science and Technology"

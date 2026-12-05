@@ -1,0 +1,181 @@
+{
+  "bootstrap_reps": 10000,
+  "seed": 20260804,
+  "repeats": 3,
+  "arms": {
+    "per_criterion": {
+      "n_repeats": 3,
+      "RCV": 0.355,
+      "conditions": {
+        "D1": {
+          "auroc_per_repeat": [
+            0.919,
+            0.796,
+            0.735
+          ],
+          "auroc_mean_over_repeats": 0.817,
+          "ci95_two_level": [
+            0.672,
+            0.938
+          ],
+          "auroc_of_3rep_mean_score": 0.855
+        },
+        "D2": {
+          "auroc_per_repeat": [
+            0.886,
+            0.879,
+            0.841
+          ],
+          "auroc_mean_over_repeats": 0.869,
+          "ci95_two_level": [
+            0.745,
+            0.963
+          ],
+          "auroc_of_3rep_mean_score": 0.892
+        },
+        "D4": {
+          "auroc_per_repeat": [
+            0.91,
+            0.845,
+            0.83
+          ],
+          "auroc_mean_over_repeats": 0.862,
+          "ci95_two_level": [
+            0.734,
+            0.96
+          ],
+          "auroc_of_3rep_mean_score": 0.902
+        },
+        "D6": {
+          "auroc_per_repeat": [
+            0.679,
+            0.708,
+            0.674
+          ],
+          "auroc_mean_over_repeats": 0.687,
+          "ci95_two_level": [
+            0.51,
+            0.84
+          ],
+          "auroc_of_3rep_mean_score": 0.748
+        }
+      }
+    },
+    "holistic_x2": {
+      "n_repeats": 3,
+      "RCV": 0,
+      "conditions": {
+        "D1": {
+          "auroc_per_repeat": [
+            0.301,
+            0.411,
+            0.409
+          ],
+          "auroc_mean_over_repeats": 0.374,
+          "ci95_two_level": [
+            0.206,
+            0.565
+          ],
+          "auroc_of_3rep_mean_score": 0.351
+        },
+        "D2": {
+          "auroc_per_repeat": [
+            0.41,
+            0.406,
+            0.472
+          ],
+          "auroc_mean_over_repeats": 0.429,
+          "ci95_two_level": [
+            0.245,
+            0.603
+          ],
+          "auroc_of_3rep_mean_score": 0.427
+        },
+        "D4": {
+          "auroc_per_repeat": [
+            0.729,
+            0.754,
+            0.8
+          ],
+          "auroc_mean_over_repeats": 0.761,
+          "ci95_two_level": [
+            0.601,
+            0.9
+          ],
+          "auroc_of_3rep_mean_score": 0.805
+        },
+        "D6": {
+          "auroc_per_repeat": [
+            0.496,
+            0.649,
+            0.665
+          ],
+          "auroc_mean_over_repeats": 0.603,
+          "ci95_two_level": [
+            0.426,
+            0.779
+          ],
+          "auroc_of_3rep_mean_score": 0.616
+        }
+      }
+    },
+    "holistic_x1": {
+      "n_repeats": 3,
+      "RCV": 0.03,
+      "conditions": {
+        "D1": {
+          "auroc_per_repeat": [
+            0.403,
+            0.458,
+            0.465
+          ],
+          "auroc_mean_over_repeats": 0.442,
+          "ci95_two_level": [
+            0.263,
+            0.624
+          ],
+          "auroc_of_3rep_mean_score": 0.411
+        },
+        "D2": {
+          "auroc_per_repeat": [
+            0.5,
+            0.474,
+            0.511
+          ],
+          "auroc_mean_over_repeats": 0.495,
+          "ci95_two_level": [
+            0.318,
+            0.672
+          ],
+          "auroc_of_3rep_mean_score": 0.495
+        },
+        "D4": {
+          "auroc_per_repeat": [
+            0.761,
+            0.743,
+            0.757
+          ],
+          "auroc_mean_over_repeats": 0.754,
+          "ci95_two_level": [
+            0.589,
+            0.892
+          ],
+          "auroc_of_3rep_mean_score": 0.801
+        },
+        "D6": {
+          "auroc_per_repeat": [
+            0.578,
+            0.623,
+            0.695
+          ],
+          "auroc_mean_over_repeats": 0.632,
+          "ci95_two_level": [
+            0.453,
+            0.8
+          ],
+          "auroc_of_3rep_mean_score": 0.682
+        }
+      }
+    }
+  }
+}

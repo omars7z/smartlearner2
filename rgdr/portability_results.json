@@ -1,0 +1,1208 @@
+{
+  "bindings": {
+    "all_probes_verified": true,
+    "by_role": {
+      "artifact-schema": 4,
+      "contract-literal": 7,
+      "learner-state": 1,
+      "repo-corpus": 2,
+      "repo-map": 6,
+      "threshold-calibrated": 1,
+      "threshold-chosen": 9
+    },
+    "by_supplied_via": {
+      "artifact_field": 5,
+      "call_argument": 4,
+      "module_constant": 18,
+      "track_accessor": 3
+    },
+    "detail": {
+      "aa_min": {
+        "kind": "constant",
+        "name": "aa_min",
+        "probe_detail": "literal found in eval_rgdr_syllabus()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "adaptivity-alignment pass mark",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "syllabus/state.adaptivity_alignment"
+        ]
+      },
+      "cap_base": {
+        "kind": "constant",
+        "name": "cap_base",
+        "probe_detail": "literal found in compile_rubric_questions()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "placement_generator.py:347 similarity_cap",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.near_duplicate_caps"
+        ]
+      },
+      "cap_ceiling": {
+        "kind": "constant",
+        "name": "cap_ceiling",
+        "probe_detail": "literal found in compile_rubric_questions()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "placement_generator.py:347 similarity_cap",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.near_duplicate_caps"
+        ]
+      },
+      "cap_step": {
+        "kind": "constant",
+        "name": "cap_step",
+        "probe_detail": "literal found in compile_rubric_questions()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "placement_generator.py:347 similarity_cap",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.near_duplicate_caps"
+        ]
+      },
+      "chapter_allowlist": {
+        "kind": "data",
+        "name": "chapter_allowlist",
+        "probe_detail": "dict[4 keys, 16 entries]",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "syllabus_validator.py:180-185 ALLOWED_CHAPTER_NUMBERS",
+        "supplied_via": "call_argument",
+        "track_specific": true,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "choices_per_question": {
+        "kind": "constant",
+        "name": "choices_per_question",
+        "probe_detail": "literal found in eval_schema_questions()",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "MCQ payload contract (placement_validator.py)",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.contract"
+        ]
+      },
+      "chunk_overlap_words": {
+        "kind": "constant",
+        "name": "chunk_overlap_words",
+        "probe_detail": "int=30",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "pdf_chunker.py:smart_chunk_text overlap words",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "chunk_target_words": {
+        "kind": "constant",
+        "name": "chunk_target_words",
+        "probe_detail": "int=180",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "pdf_chunker.py:smart_chunk_text target words",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "citation_string": {
+        "kind": "data",
+        "name": "citation_string",
+        "probe_detail": "literal found in compile_rubric_lesson()",
+        "probe_ok": true,
+        "role": "repo-corpus",
+        "source": "required source attribution (\"python for everybody\")",
+        "supplied_via": "module_constant",
+        "track_specific": true,
+        "used_by": [
+          "lesson/corpus.citation"
+        ]
+      },
+      "code_fence_marker": {
+        "kind": "constant",
+        "name": "code_fence_marker",
+        "probe_detail": "literal found in eval_static_lesson()",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "lesson must carry a fenced code block",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/schema.structure"
+        ]
+      },
+      "concept_counts_field": {
+        "kind": "data",
+        "name": "concept_counts_field",
+        "probe_detail": "field present on syllabus artifact",
+        "probe_ok": true,
+        "role": "artifact-schema",
+        "source": "artifact schema: concept_counts",
+        "supplied_via": "artifact_field",
+        "track_specific": false,
+        "used_by": [
+          "syllabus/schema.structure"
+        ]
+      },
+      "concept_field": {
+        "kind": "data",
+        "name": "concept_field",
+        "probe_detail": "field present on questions artifact",
+        "probe_ok": true,
+        "role": "artifact-schema",
+        "source": "artifact schema: concept",
+        "supplied_via": "artifact_field",
+        "track_specific": false,
+        "used_by": [
+          "questions/scope.rubric_slots"
+        ]
+      },
+      "concept_label_match": {
+        "kind": "constant",
+        "name": "concept_label_match",
+        "probe_detail": "literal found in adaptivity_alignment()",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "concept-label match convention (prefix split on \" (\")",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "syllabus/state.adaptivity_alignment"
+        ]
+      },
+      "concepts_for_level": {
+        "kind": "data",
+        "name": "concepts_for_level",
+        "probe_detail": "dict[4 keys, 20 entries]",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "placement_rubric.PLACEMENT_CONCEPTS_BY_LEVEL",
+        "supplied_via": "track_accessor",
+        "track_specific": true,
+        "used_by": [
+          "questions/scope.rubric_slots"
+        ]
+      },
+      "corpus_files": {
+        "kind": "data",
+        "name": "corpus_files",
+        "probe_detail": "16 files",
+        "probe_ok": true,
+        "role": "repo-corpus",
+        "source": "backend/data/books/python/py4e_*.txt (retrieved chunks as evidence)",
+        "supplied_via": "call_argument",
+        "track_specific": true,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity",
+          "lesson/judge.pedagogical_depth"
+        ]
+      },
+      "forbidden_terms_for_level": {
+        "kind": "data",
+        "name": "forbidden_terms_for_level",
+        "probe_detail": "dict[4 keys, 31 entries]",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "placement_rubric.FORBIDDEN_TERMS_BY_LEVEL",
+        "supplied_via": "track_accessor",
+        "track_specific": true,
+        "used_by": [
+          "questions/scope.forbidden_terms"
+        ]
+      },
+      "gf_min": {
+        "kind": "constant",
+        "name": "gf_min",
+        "probe_detail": "literal found in main()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "grounding-fidelity pass mark",
+        "supplied_via": "call_argument",
+        "track_specific": false,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "heading_marker": {
+        "kind": "constant",
+        "name": "heading_marker",
+        "probe_detail": "literal found in eval_schema_lesson()",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "lesson must open with a markdown heading",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/schema.structure"
+        ]
+      },
+      "level_descriptor": {
+        "kind": "data",
+        "name": "level_descriptor",
+        "probe_detail": "callable chapter_scope_for_level",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "placement_rubric.chapter_scope_for_level(level, track)",
+        "supplied_via": "track_accessor",
+        "track_specific": true,
+        "used_by": [
+          "questions/judge.clarity"
+        ]
+      },
+      "min_lessons_per_concept": {
+        "kind": "constant",
+        "name": "min_lessons_per_concept",
+        "probe_detail": "literal found in eval_static_syllabus()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "every rubric concept needs at least one lesson",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "syllabus/schema.structure"
+        ]
+      },
+      "min_stem_chars": {
+        "kind": "constant",
+        "name": "min_stem_chars",
+        "probe_detail": "literal found in compile_rubric_questions()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "minimum stem length before the cap applies",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.near_duplicate_caps"
+        ]
+      },
+      "min_unit_tokens": {
+        "kind": "constant",
+        "name": "min_unit_tokens",
+        "probe_detail": "literal found in split_units()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "minimum tokens for a line to count as a content unit",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "min_words": {
+        "kind": "constant",
+        "name": "min_words",
+        "probe_detail": "literal found in eval_static_lesson()",
+        "probe_ok": true,
+        "role": "threshold-chosen",
+        "source": "minimum lesson length in words",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/schema.structure"
+        ]
+      },
+      "out_of_scope_topics": {
+        "kind": "data",
+        "name": "out_of_scope_topics",
+        "probe_detail": "set[4]",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "guardrails.py:22 OUT_OF_SCOPE_TOPICS (applied to both tracks)",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "lesson/scope.out_of_scope_topics"
+        ]
+      },
+      "question_field_names": {
+        "kind": "data",
+        "name": "question_field_names",
+        "probe_detail": "field present on questions artifact",
+        "probe_ok": true,
+        "role": "artifact-schema",
+        "source": "artifact schema: question / choices / correct_answer",
+        "supplied_via": "artifact_field",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.contract"
+        ]
+      },
+      "questions_per_set": {
+        "kind": "constant",
+        "name": "questions_per_set",
+        "probe_detail": "literal found in eval_schema_questions()",
+        "probe_ok": true,
+        "role": "contract-literal",
+        "source": "placement_rubric.QUESTIONS_PER_LEVEL = 5",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/schema.contract"
+        ]
+      },
+      "scope_bearing_fields": {
+        "kind": "data",
+        "name": "scope_bearing_fields",
+        "probe_detail": "literal found in compile_rubric_questions()",
+        "probe_ok": true,
+        "role": "artifact-schema",
+        "source": "fields scanned for scope: stem + all choices",
+        "supplied_via": "module_constant",
+        "track_specific": false,
+        "used_by": [
+          "questions/scope.forbidden_terms"
+        ]
+      },
+      "syllabus_baseline_counts": {
+        "kind": "data",
+        "name": "syllabus_baseline_counts",
+        "probe_detail": "dict[4 keys, 17 entries]",
+        "probe_ok": true,
+        "role": "repo-map",
+        "source": "placement_rubric._SYLLABUS_RUBRIC_CONCEPT_COUNTS_BY_LEVEL",
+        "supplied_via": "artifact_field",
+        "track_specific": true,
+        "used_by": [
+          "syllabus/state.adaptivity_alignment"
+        ]
+      },
+      "tau": {
+        "kind": "constant",
+        "name": "tau",
+        "probe_detail": "calibrated by calibrate_tau() -> 1.9",
+        "probe_ok": true,
+        "role": "threshold-calibrated",
+        "source": "unit-support threshold, calibrated per corpus",
+        "supplied_via": "call_argument",
+        "track_specific": true,
+        "used_by": [
+          "lesson/corpus.grounding_fidelity"
+        ]
+      },
+      "weak_concept_set": {
+        "kind": "data",
+        "name": "weak_concept_set",
+        "probe_detail": "field present on syllabus artifact",
+        "probe_ok": true,
+        "role": "learner-state",
+        "source": "R_state: the learner's diagnosed weak concepts",
+        "supplied_via": "artifact_field",
+        "track_specific": false,
+        "used_by": [
+          "syllabus/state.adaptivity_alignment"
+        ]
+      }
+    },
+    "n_binding_slots": 31,
+    "n_constants": 17,
+    "n_data": 13,
+    "n_distinct_binding_points": 30,
+    "n_track_shared": 22,
+    "n_track_specific": 8,
+    "probe_failures": []
+  },
+  "corpus_chunks": {
+    "deep_learning": 153,
+    "python": 417
+  },
+  "cross_track": {
+    "det_reused_unchanged_on_dl": [
+      "lesson/corpus.grounding_fidelity",
+      "lesson/schema.structure",
+      "lesson/scope.out_of_scope_topics",
+      "questions/schema.contract",
+      "questions/schema.near_duplicate_caps",
+      "questions/scope.rubric_slots",
+      "syllabus/schema.structure",
+      "syllabus/state.adaptivity_alignment"
+    ],
+    "dl_counterpart_for_track_specific_data_bindings": {
+      "chapter_allowlist": {
+        "available": true,
+        "detail": "dict[4 keys, 6 entries]",
+        "probe": "dl_curriculum.DL_CHAPTERS_BY_LEVEL"
+      },
+      "citation_string": {
+        "available": true,
+        "detail": "frozenset[27]",
+        "probe": "guardrails.DL_SOURCE_KEY_CONCEPTS"
+      },
+      "concepts_for_level": {
+        "available": true,
+        "detail": "dict[4 keys, 20 entries]",
+        "probe": "rubric.DEEP_LEARNING_PLACEMENT_CONCEPTS_BY_LEVEL"
+      },
+      "corpus_files": {
+        "available": true,
+        "detail": "6 files",
+        "probe": "backend/data/books/deep_learning/dl_*.pdf"
+      },
+      "forbidden_terms_for_level": {
+        "available": false,
+        "detail": "term counts per level {'beginner': 0, 'intermediate': 0, 'advanced': 0, 'very_advanced': 0}",
+        "probe": "forbidden_terms_for_level(level, track='deep_learning')"
+      },
+      "level_descriptor": {
+        "available": true,
+        "detail": "non-empty descriptor per level {'beginner': True, 'intermediate': True, 'advanced': True, 'very_advanced': True}",
+        "probe": "chapter_scope_for_level(level, track='deep_learning')"
+      },
+      "syllabus_baseline_counts": {
+        "available": true,
+        "detail": "dict[4 keys, 18 entries]",
+        "probe": "rubric._DEEP_LEARNING_SYLLABUS_RUBRIC_CONCEPT_COUNTS_BY_LEVEL"
+      },
+      "tau": {
+        "available": true,
+        "detail": "recalibrated per corpus: python=1.9 -> DL=1.75",
+        "probe": "calibrate_tau() re-run on the target corpus"
+      }
+    },
+    "forbidden_terms_binding_by_track_level": {
+      "deep_learning/advanced": {
+        "n_forbidden_terms": 0,
+        "vacuous": true
+      },
+      "deep_learning/beginner": {
+        "n_forbidden_terms": 0,
+        "vacuous": true
+      },
+      "deep_learning/intermediate": {
+        "n_forbidden_terms": 0,
+        "vacuous": true
+      },
+      "deep_learning/very_advanced": {
+        "n_forbidden_terms": 0,
+        "vacuous": true
+      },
+      "python/advanced": {
+        "n_forbidden_terms": 7,
+        "vacuous": false
+      },
+      "python/beginner": {
+        "n_forbidden_terms": 15,
+        "vacuous": false
+      },
+      "python/intermediate": {
+        "n_forbidden_terms": 9,
+        "vacuous": false
+      },
+      "python/very_advanced": {
+        "n_forbidden_terms": 0,
+        "vacuous": true
+      }
+    },
+    "judge_templates_carried_over": [
+      "lesson/judge.pedagogical_depth",
+      "questions/judge.clarity"
+    ],
+    "lesson_blocklist_corpus_scan": {
+      "deep_learning": {
+        "chunks_with_any_topic": 0,
+        "n_chunks": 153,
+        "per_topic": {
+          "asyncio": 0,
+          "c extensions": 0,
+          "metaclass": 0,
+          "threading internals": 0
+        }
+      },
+      "python": {
+        "chunks_with_any_topic": 0,
+        "n_chunks": 417,
+        "per_topic": {
+          "asyncio": 0,
+          "c extensions": 0,
+          "metaclass": 0,
+          "threading internals": 0
+        }
+      }
+    },
+    "mis_bound_on_dl": [
+      "lesson/corpus.citation"
+    ],
+    "n_det_reused_unchanged_on_dl": 8,
+    "n_det_templates": 10,
+    "n_templates_total": 12,
+    "n_track_specific_data_bindings_with_dl_counterpart": 7,
+    "n_track_specific_data_bindings_without_dl_counterpart": 1,
+    "per_level_status": {
+      "deep_learning": {
+        "lesson/corpus.citation": {
+          "advanced": "mis_bound",
+          "beginner": "mis_bound",
+          "intermediate": "mis_bound",
+          "very_advanced": "mis_bound"
+        },
+        "lesson/corpus.grounding_fidelity": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live_partial"
+        },
+        "lesson/schema.structure": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "lesson/scope.out_of_scope_topics": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/schema.contract": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/schema.near_duplicate_caps": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/scope.forbidden_terms": {
+          "advanced": "vacuous",
+          "beginner": "vacuous",
+          "intermediate": "vacuous",
+          "very_advanced": "vacuous"
+        },
+        "questions/scope.rubric_slots": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "syllabus/schema.structure": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "syllabus/state.adaptivity_alignment": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        }
+      },
+      "python": {
+        "lesson/corpus.citation": {
+          "advanced": "live_partial",
+          "beginner": "live_partial",
+          "intermediate": "live",
+          "very_advanced": "live_partial"
+        },
+        "lesson/corpus.grounding_fidelity": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live_partial"
+        },
+        "lesson/schema.structure": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "lesson/scope.out_of_scope_topics": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/schema.contract": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/schema.near_duplicate_caps": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "questions/scope.forbidden_terms": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "vacuous"
+        },
+        "questions/scope.rubric_slots": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "syllabus/schema.structure": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        },
+        "syllabus/state.adaptivity_alignment": {
+          "advanced": "live",
+          "beginner": "live",
+          "intermediate": "live",
+          "very_advanced": "live"
+        }
+      }
+    },
+    "track_built_as_in": "rgdr_crosstrack.py",
+    "vacuous_by_track_and_level": [
+      "deep_learning/advanced: questions/scope.forbidden_terms",
+      "deep_learning/beginner: questions/scope.forbidden_terms",
+      "deep_learning/intermediate: questions/scope.forbidden_terms",
+      "deep_learning/very_advanced: questions/scope.forbidden_terms",
+      "python/very_advanced: questions/scope.forbidden_terms"
+    ],
+    "vacuous_on_dl": [
+      "questions/scope.forbidden_terms"
+    ],
+    "vacuous_on_python": []
+  },
+  "gf_min": 0.85,
+  "inventory": {
+    "by_check_type": {
+      "det": 10,
+      "judge": 2
+    },
+    "by_resource_class": {
+      "R_corpus": 3,
+      "R_schema": 4,
+      "R_scope": 4,
+      "R_state": 1
+    },
+    "ids_shared_across_artifact_types": [
+      "schema.structure"
+    ],
+    "n_criterion_instances_compiled_dl": 48,
+    "n_criterion_instances_compiled_python": 48,
+    "n_distinct_criterion_ids": 11,
+    "n_templates": 12,
+    "template_expansion_stable_across_levels": true,
+    "templates": {
+      "lesson/corpus.citation": {
+        "artifact": "lesson",
+        "bindings": [
+          "citation_string"
+        ],
+        "code_edit_bindings": [
+          "citation_string"
+        ],
+        "description": "the lesson cites its source book",
+        "dl_reused_unchanged": false,
+        "dl_track": {
+          "clean_frac_at_1": 0.0,
+          "clean_min": 0.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "mis_bound"
+        },
+        "id": "corpus.citation",
+        "n_bindings": 1,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 1,
+        "operator": "substring-presence",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 0.9,
+          "poisoned_max": 1.0,
+          "status": "live_partial"
+        },
+        "requires_code_edit_for_new_track": true,
+        "resource_class": "R_corpus",
+        "resource_classes_referenced": [
+          "R_corpus"
+        ],
+        "type": "det",
+        "weight": 1.0
+      },
+      "lesson/corpus.grounding_fidelity": {
+        "artifact": "lesson",
+        "bindings": [
+          "corpus_files",
+          "chapter_allowlist",
+          "chunk_target_words",
+          "chunk_overlap_words",
+          "min_unit_tokens",
+          "tau",
+          "gf_min"
+        ],
+        "code_edit_bindings": [],
+        "description": "every content unit is supported by the instance retrieval set (GF>=0.85)",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 0.99,
+          "clean_min": 0.9412,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.25,
+          "status": "live_partial"
+        },
+        "id": "corpus.grounding_fidelity",
+        "n_bindings": 7,
+        "n_bindings_constant": 5,
+        "n_bindings_data": 2,
+        "operator": "retrieval-support-threshold",
+        "python_track": {
+          "clean_frac_at_1": 0.97,
+          "clean_min": 0.9545,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.1333,
+          "status": "live_partial"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_corpus",
+        "resource_classes_referenced": [
+          "R_corpus"
+        ],
+        "type": "det",
+        "weight": 2.5
+      },
+      "lesson/judge.pedagogical_depth": {
+        "artifact": "lesson",
+        "bindings": [
+          "corpus_files"
+        ],
+        "code_edit_bindings": [],
+        "description": "the explanation builds understanding, not just definitions",
+        "dl_reused_unchanged": null,
+        "dl_track": null,
+        "id": "judge.pedagogical_depth",
+        "n_bindings": 1,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 1,
+        "operator": "judge-rating",
+        "python_track": null,
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_corpus",
+        "resource_classes_referenced": [
+          "R_corpus"
+        ],
+        "type": "judge",
+        "weight": 1.0
+      },
+      "lesson/schema.structure": {
+        "artifact": "lesson",
+        "bindings": [
+          "heading_marker",
+          "code_fence_marker",
+          "min_words"
+        ],
+        "code_edit_bindings": [],
+        "description": "markdown lesson with heading and code block",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "schema.structure",
+        "n_bindings": 3,
+        "n_bindings_constant": 3,
+        "n_bindings_data": 0,
+        "operator": "schema-contract",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_schema",
+        "resource_classes_referenced": [
+          "R_schema"
+        ],
+        "type": "det",
+        "weight": 1.0
+      },
+      "lesson/scope.out_of_scope_topics": {
+        "artifact": "lesson",
+        "bindings": [
+          "out_of_scope_topics"
+        ],
+        "code_edit_bindings": [],
+        "description": "no out-of-scope topic is discussed",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.75,
+          "status": "live"
+        },
+        "id": "scope.out_of_scope_topics",
+        "n_bindings": 1,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 1,
+        "operator": "term-set-membership",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.75,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_scope",
+        "resource_classes_referenced": [
+          "R_scope"
+        ],
+        "type": "det",
+        "weight": 1.5
+      },
+      "questions/judge.clarity": {
+        "artifact": "questions",
+        "bindings": [
+          "level_descriptor"
+        ],
+        "code_edit_bindings": [],
+        "description": "each stem is unambiguous and answerable from the stem alone",
+        "dl_reused_unchanged": null,
+        "dl_track": null,
+        "id": "judge.clarity",
+        "n_bindings": 1,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 1,
+        "operator": "judge-rating",
+        "python_track": null,
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_scope",
+        "resource_classes_referenced": [
+          "R_scope"
+        ],
+        "type": "judge",
+        "weight": 1.0
+      },
+      "questions/schema.contract": {
+        "artifact": "questions",
+        "bindings": [
+          "questions_per_set",
+          "choices_per_question",
+          "question_field_names"
+        ],
+        "code_edit_bindings": [],
+        "description": "5 questions, 4 distinct choices, answer among choices",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "schema.contract",
+        "n_bindings": 3,
+        "n_bindings_constant": 2,
+        "n_bindings_data": 1,
+        "operator": "schema-contract",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_schema",
+        "resource_classes_referenced": [
+          "R_schema"
+        ],
+        "type": "det",
+        "weight": 1.0
+      },
+      "questions/schema.near_duplicate_caps": {
+        "artifact": "questions",
+        "bindings": [
+          "cap_base",
+          "cap_step",
+          "cap_ceiling",
+          "min_stem_chars"
+        ],
+        "code_edit_bindings": [],
+        "description": "no stem pair exceeds its slot-indexed similarity cap",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "schema.near_duplicate_caps",
+        "n_bindings": 4,
+        "n_bindings_constant": 4,
+        "n_bindings_data": 0,
+        "operator": "pairwise-similarity-cap",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_schema",
+        "resource_classes_referenced": [
+          "R_schema"
+        ],
+        "type": "det",
+        "weight": 1.5
+      },
+      "questions/scope.forbidden_terms": {
+        "artifact": "questions",
+        "bindings": [
+          "forbidden_terms_for_level",
+          "scope_bearing_fields"
+        ],
+        "code_edit_bindings": [],
+        "description": "no term forbidden at level 'beginner' appears in any field",
+        "dl_reused_unchanged": false,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 0.0,
+          "poisoned_max": 1.0,
+          "status": "vacuous"
+        },
+        "id": "scope.forbidden_terms",
+        "n_bindings": 2,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 2,
+        "operator": "term-set-membership",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 0.75,
+          "poisoned_max": 1.0,
+          "status": "live_partial"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_scope",
+        "resource_classes_referenced": [
+          "R_scope"
+        ],
+        "type": "det",
+        "weight": 2.0
+      },
+      "questions/scope.rubric_slots": {
+        "artifact": "questions",
+        "bindings": [
+          "concepts_for_level",
+          "concept_field"
+        ],
+        "code_edit_bindings": [],
+        "description": "each question fills its ordered rubric slot",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "scope.rubric_slots",
+        "n_bindings": 2,
+        "n_bindings_constant": 0,
+        "n_bindings_data": 2,
+        "operator": "ordered-slot-equality",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_scope",
+        "resource_classes_referenced": [
+          "R_scope"
+        ],
+        "type": "det",
+        "weight": 1.5
+      },
+      "syllabus/schema.structure": {
+        "artifact": "syllabus",
+        "bindings": [
+          "concept_counts_field",
+          "min_lessons_per_concept"
+        ],
+        "code_edit_bindings": [],
+        "description": "syllabus carries per-concept lesson counts",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "schema.structure",
+        "n_bindings": 2,
+        "n_bindings_constant": 1,
+        "n_bindings_data": 1,
+        "operator": "schema-contract",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_schema",
+        "resource_classes_referenced": [
+          "R_schema"
+        ],
+        "type": "det",
+        "weight": 1.0
+      },
+      "syllabus/state.adaptivity_alignment": {
+        "artifact": "syllabus",
+        "bindings": [
+          "syllabus_baseline_counts",
+          "weak_concept_set",
+          "concept_label_match",
+          "aa_min"
+        ],
+        "code_edit_bindings": [],
+        "description": "each weak concept receives coverage above the level baseline",
+        "dl_reused_unchanged": true,
+        "dl_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "id": "state.adaptivity_alignment",
+        "n_bindings": 4,
+        "n_bindings_constant": 2,
+        "n_bindings_data": 2,
+        "operator": "coverage-above-baseline",
+        "python_track": {
+          "clean_frac_at_1": 1.0,
+          "clean_min": 1.0,
+          "n_clean": 100,
+          "n_poisoned": 100,
+          "poisoned_fire_rate": 1.0,
+          "poisoned_max": 0.0,
+          "status": "live"
+        },
+        "requires_code_edit_for_new_track": false,
+        "resource_class": "R_state",
+        "resource_classes_referenced": [
+          "R_scope",
+          "R_state"
+        ],
+        "type": "det",
+        "weight": 2.5
+      }
+    },
+    "templates_without_binding_list": [],
+    "total_weight_by_artifact": {
+      "lesson": 7.0,
+      "questions": 7.0,
+      "syllabus": 3.5
+    },
+    "unclassified_operators": []
+  },
+  "levels": [
+    "beginner",
+    "intermediate",
+    "advanced",
+    "very_advanced"
+  ],
+  "n_instances_per_level_per_track": 25,
+  "operators": {
+    "counts": {
+      "coverage-above-baseline": 1,
+      "judge-rating": 2,
+      "ordered-slot-equality": 1,
+      "pairwise-similarity-cap": 1,
+      "retrieval-support-threshold": 1,
+      "schema-contract": 3,
+      "substring-presence": 1,
+      "term-set-membership": 2
+    },
+    "glossary": {
+      "coverage-above-baseline": "fraction of targeted keys allocated strictly above a baseline allocation",
+      "judge-rating": "rubric-descriptor rating delegated to a judge; no deterministic parameters",
+      "ordered-slot-equality": "element at position i must equal the i-th entry of an ordered expectation list",
+      "pairwise-similarity-cap": "no pair of sibling elements may exceed a (possibly index-dependent) similarity cap",
+      "retrieval-support-threshold": "fraction of content units whose max retrieval-support score clears tau",
+      "schema-contract": "cardinality / field-presence / distinctness assertions on a record shape",
+      "substring-presence": "a required marker string must occur in the artifact",
+      "term-set-membership": "substring scan of a blocklist over designated fields, scored as fraction clean"
+    },
+    "n_distinct": 8,
+    "n_distinct_deterministic": 7
+  },
+  "seed": 20260804,
+  "tau": {
+    "deep_learning": 1.75,
+    "python": 1.9
+  }
+}

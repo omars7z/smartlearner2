@@ -1,0 +1,153 @@
+{
+  "variant_id": "v1_production",
+  "note": "Adopted production prompt, unchanged (baseline).",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": null,
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:34:42.867060+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'items' in the expression items = [1, 2, 3]?",
+        "choices": [
+          "int",
+          "float",
+          "list",
+          "str"
+        ],
+        "correct_answer": "list",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the value of the expression (3 + 4) * 2?",
+        "choices": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "correct_answer": "14",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What will be the output of the following Python code: x = 5; y = 10; if x > 2 and y < 15: print('Condition met'); else: print('Condition not met')?",
+        "choices": [
+          "Condition met",
+          "Condition not met",
+          "Error: invalid syntax",
+          "No output"
+        ],
+        "correct_answer": "Condition met",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What will be the output of the following Python code: greeting = 'Hello, '; name = 'John'; print(greeting + name)?",
+        "choices": [
+          "'Hello, John'",
+          "'Hello, '",
+          "'John'",
+          "Error"
+        ],
+        "correct_answer": "'Hello, John'",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to run a Python program with a line of code that has a syntax error, such as 'prnt('Hello World')' instead of 'print('Hello World')'?",
+        "choices": [
+          "The program will run and print 'Hello World'",
+          "The program will run but print an empty line",
+          "The program will stop running and display an error message",
+          "The program will run and print 'Hello World' with a warning message"
+        ],
+        "correct_answer": "The program will stop running and display an error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'items' in the expression items = [1, 2, 3]?",
+        "choices": [
+          "int",
+          "float",
+          "list",
+          "str"
+        ],
+        "correct_answer": "list",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the value of the expression (3 + 4) * 2?",
+        "choices": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "correct_answer": "14",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What will be the output of the following Python code: x = 5; y = 10; if x > 2 and y < 15: print('Condition met'); else: print('Condition not met')?",
+        "choices": [
+          "Condition met",
+          "Condition not met",
+          "Error: invalid syntax",
+          "No output"
+        ],
+        "correct_answer": "Condition met",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What will be the output of the following Python code: greeting = 'Hello, '; name = 'John'; print(greeting + name)?",
+        "choices": [
+          "'Hello, John'",
+          "'Hello, '",
+          "'John'",
+          "Error"
+        ],
+        "correct_answer": "'Hello, John'",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to run a Python program with a line of code that has a syntax error, such as 'prnt('Hello World')' instead of 'print('Hello World')'?",
+        "choices": [
+          "The program will run and print 'Hello World'",
+          "The program will run but print an empty line",
+          "The program will stop running and display an error message",
+          "The program will run and print 'Hello World' with a warning message"
+        ],
+        "correct_answer": "The program will stop running and display an error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations.",
+      "set_coherence": "The five questions feel like a coherent block for one tier."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-suited for the beginner level in Python, with clear and coherent questions that test understanding rather than memorization. The questions are fair and unambiguous, and the content fits within the Python for Everybody foundations scope.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "variant_id": "v2_no_antirepetition",
+  "note": "Production prompt minus anti-repetition clauses; expect duplicate stems (D4), lower Set Diversity.",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": "Placement MCQ generator aligned to the selected track's source material. You will receive a rubric_concept in the user message: generate ONE question for THAT concept ONLY. Do NOT introduce concepts, syntax, or ideas from other levels or chapters. Strictly follow the dynamic scope and the ordered rubric_concepts list. For beginner level, avoid advanced framework/system-design topics unless explicitly included in scope. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia.",
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:45:08.795519+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "A quiz asks about Variables, values, and types. Which answer should be selected?",
+        "choices": [
+          "It replaces the need to test or debug your code.",
+          "It is only relevant for machine learning projects.",
+          "It is a core idea about Variables, values, and types, used to write predictable Python code.",
+          "It can only be used inside web frameworks."
+        ],
+        "correct_answer": "It is a core idea about Variables, values, and types, used to write predictable Python code.",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "From these options, choose the strongest description of Expressions and operators.",
+        "choices": [
+          "It can only be used inside web frameworks.",
+          "It is only useful after learning advanced networking topics.",
+          "It describes practical use of Expressions and operators in normal Python exercises.",
+          "It means Python programs never produce runtime errors."
+        ],
+        "correct_answer": "It describes practical use of Expressions and operators in normal Python exercises.",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "Pick the best explanation of Conditionals.",
+        "choices": [
+          "It is unrelated to expressions, conditions, or loops.",
+          "It can only be used inside web frameworks.",
+          "It is only relevant for machine learning projects.",
+          "It focuses on Conditionals and applying it correctly in small Python tasks."
+        ],
+        "correct_answer": "It focuses on Conditionals and applying it correctly in small Python tasks.",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "Which choice shows correct understanding of Strings and basic I/O?",
+        "choices": [
+          "It is a core idea about Strings and basic I/O, used to write predictable Python code.",
+          "It replaces the need to test or debug your code.",
+          "It is not used in beginner-level Python at all.",
+          "It is only useful after learning advanced networking topics."
+        ],
+        "correct_answer": "It is a core idea about Strings and basic I/O, used to write predictable Python code.",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "In a beginner Python lesson, what does Programs, semantics, and errors usually mean?",
+        "choices": [
+          "It is only relevant for machine learning projects.",
+          "It is a core idea about Programs, semantics, and errors, used to write predictable Python code.",
+          "It replaces the need to test or debug your code.",
+          "It means Python programs never produce runtime errors."
+        ],
+        "correct_answer": "It is a core idea about Programs, semantics, and errors, used to write predictable Python code.",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "A quiz asks about Variables, values, and types. Which answer should be selected?",
+        "choices": [
+          "It replaces the need to test or debug your code.",
+          "It is only relevant for machine learning projects.",
+          "It is a core idea about Variables, values, and types, used to write predictable Python code.",
+          "It can only be used inside web frameworks."
+        ],
+        "correct_answer": "It is a core idea about Variables, values, and types, used to write predictable Python code.",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "From these options, choose the strongest description of Expressions and operators.",
+        "choices": [
+          "It can only be used inside web frameworks.",
+          "It is only useful after learning advanced networking topics.",
+          "It describes practical use of Expressions and operators in normal Python exercises.",
+          "It means Python programs never produce runtime errors."
+        ],
+        "correct_answer": "It describes practical use of Expressions and operators in normal Python exercises.",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "Pick the best explanation of Conditionals.",
+        "choices": [
+          "It is unrelated to expressions, conditions, or loops.",
+          "It can only be used inside web frameworks.",
+          "It is only relevant for machine learning projects.",
+          "It focuses on Conditionals and applying it correctly in small Python tasks."
+        ],
+        "correct_answer": "It focuses on Conditionals and applying it correctly in small Python tasks.",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "Which choice shows correct understanding of Strings and basic I/O?",
+        "choices": [
+          "It is a core idea about Strings and basic I/O, used to write predictable Python code.",
+          "It replaces the need to test or debug your code.",
+          "It is not used in beginner-level Python at all.",
+          "It is only useful after learning advanced networking topics."
+        ],
+        "correct_answer": "It is a core idea about Strings and basic I/O, used to write predictable Python code.",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "In a beginner Python lesson, what does Programs, semantics, and errors usually mean?",
+        "choices": [
+          "It is only relevant for machine learning projects.",
+          "It is a core idea about Programs, semantics, and errors, used to write predictable Python code.",
+          "It replaces the need to test or debug your code.",
+          "It means Python programs never produce runtime errors."
+        ],
+        "correct_answer": "It is a core idea about Programs, semantics, and errors, used to write predictable Python code.",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level; stem and correct answer align with that skill, not unrelated trivia.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding (predict output, choose behavior, fix logic) rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading due to sloppy wording.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations; no off-scope advanced frameworks unless appropriate for the placement level.",
+      "set_coherence": "The five questions feel like a coherent block for one tier: difficulty is consistent and slots are not repetitive."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-suited for a beginner Python placement test. Each question is clear and fair, and the content is within the scope of Python for Everybody foundations. The questions are also coherent and consistent in difficulty.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

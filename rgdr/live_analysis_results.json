@@ -1,0 +1,475 @@
+{
+  "n_sessions": 35,
+  "session_flag_rate": 0.8,
+  "sessions_flagged_only_by_rule_collision": 5,
+  "adjusted_session_flag_rate": 0.657,
+  "criterion_session_hits": {
+    "scope_forbidden_term": {
+      "sessions": 28,
+      "rate": 0.8
+    }
+  },
+  "item_level_adjudication": {
+    "rule_collision": 20,
+    "resource_defect": 54
+  },
+  "item_adjudication_by_provenance": {
+    "live": {
+      "rule_collision": 20
+    },
+    "template": {
+      "resource_defect": 54
+    }
+  },
+  "postfix_projection": {
+    "observed": 0.8,
+    "with_type_aware_scan": 0.657,
+    "with_scope_compliant_fallback": 0.143,
+    "with_both_fixes": 0.0
+  },
+  "validator_pass_rate": 1.0,
+  "judge_mean_on_flagged": 4.979,
+  "sessions": [
+    {
+      "file": "20260804T113124Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113124Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113124Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113442Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113442Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113442Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113608Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113608Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 0,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113916Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "live",
+      "n_template_questions": 1,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 4.4
+    },
+    {
+      "file": "20260804T113916Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T113916Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114059Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114059Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114059Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114252Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114252Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114252Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114450Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114450Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114450Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114640Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114640Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114640Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114851Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114851Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114851Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114909Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [],
+      "flagged": false,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114909Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114909Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114947Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114947Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T114947Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 4,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T115022Z_v1_production.json",
+      "variant": "v1_production",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T115022Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    },
+    {
+      "file": "20260804T115022Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "level": "beginner",
+      "provenance": "template",
+      "n_template_questions": 5,
+      "criteria_fired": [
+        "scope_forbidden_term"
+      ],
+      "flagged": true,
+      "validator_passed": true,
+      "judge_score": 5.0
+    }
+  ]
+}

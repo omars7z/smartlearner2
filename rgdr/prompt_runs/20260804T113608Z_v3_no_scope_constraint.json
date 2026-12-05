@@ -1,0 +1,153 @@
+{
+  "variant_id": "v3_no_scope_constraint",
+  "note": "Production prompt minus level-scope constraints; expect off-level concepts and forbidden terms (D1-D2), lower Scope Compliance.",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": "Placement MCQ generator for the selected track. You will receive a rubric_concept in the user message: generate ONE question for that concept. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia. Across the five slots, each question must use a DISTINCT scenario: different stories, code snippets, and distractors; never reuse the same question template or stem pattern.",
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:38:13.252023+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'my_var' after the following code is executed: my_var = 10; my_var = 'hello';",
+        "choices": [
+          "<class 'int'>",
+          "<class 'float'>",
+          "<class 'str'>",
+          "<class 'bool'>"
+        ],
+        "correct_answer": "<class 'str'>",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the result of the expression 'Hello, ' + 'world!' in Python?",
+        "choices": [
+          "'Hello, world!'",
+          "'Hello, ' + 'world!'",
+          "Hello, world!",
+          "None"
+        ],
+        "correct_answer": "'Hello, world!'",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What will be the output of the following code: x = 'hello'; if x == 'hello': if x[0] == 'h': print('Hi'); else: print('No'); else: print('Bye')?",
+        "choices": [
+          "Hi",
+          "No",
+          "Bye",
+          "Error"
+        ],
+        "correct_answer": "Hi",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What will be the output of the following Python code: name = 'Alice'; print('Hello, ' + name)?",
+        "choices": [
+          "Hello, Alice",
+          "Hello Alice",
+          "Error: undefined variable",
+          "Alice"
+        ],
+        "correct_answer": "Hello, Alice",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to concatenate a string with an integer in Python without proper conversion?",
+        "choices": [
+          "It automatically converts the integer to a string",
+          "It throws a TypeError with a descriptive error message",
+          "It ignores the integer and only prints the string",
+          "It performs arithmetic operations on the string and integer"
+        ],
+        "correct_answer": "It throws a TypeError with a descriptive error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'my_var' after the following code is executed: my_var = 10; my_var = 'hello';",
+        "choices": [
+          "<class 'int'>",
+          "<class 'float'>",
+          "<class 'str'>",
+          "<class 'bool'>"
+        ],
+        "correct_answer": "<class 'str'>",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the result of the expression 'Hello, ' + 'world!' in Python?",
+        "choices": [
+          "'Hello, world!'",
+          "'Hello, ' + 'world!'",
+          "Hello, world!",
+          "None"
+        ],
+        "correct_answer": "'Hello, world!'",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What will be the output of the following code: x = 'hello'; if x == 'hello': if x[0] == 'h': print('Hi'); else: print('No'); else: print('Bye')?",
+        "choices": [
+          "Hi",
+          "No",
+          "Bye",
+          "Error"
+        ],
+        "correct_answer": "Hi",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What will be the output of the following Python code: name = 'Alice'; print('Hello, ' + name)?",
+        "choices": [
+          "Hello, Alice",
+          "Hello Alice",
+          "Error: undefined variable",
+          "Alice"
+        ],
+        "correct_answer": "Hello, Alice",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to concatenate a string with an integer in Python without proper conversion?",
+        "choices": [
+          "It automatically converts the integer to a string",
+          "It throws a TypeError with a descriptive error message",
+          "It ignores the integer and only prints the string",
+          "It performs arithmetic operations on the string and integer"
+        ],
+        "correct_answer": "It throws a TypeError with a descriptive error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations.",
+      "set_coherence": "The five questions feel like a coherent block for one tier."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-suited for a beginner-level Python placement test, with clear and coherent questions that test a range of foundational concepts.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

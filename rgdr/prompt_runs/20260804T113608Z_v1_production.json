@@ -1,0 +1,14 @@
+{
+  "variant_id": "v1_production",
+  "note": "Adopted production prompt, unchanged (baseline).",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": null,
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:36:09.034204+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": null,
+  "generation_error": "AgentValidationError: Placement generator could not produce a well-formed MCQ for slot 4."
+}

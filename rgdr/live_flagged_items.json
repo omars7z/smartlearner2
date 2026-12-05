@@ -1,0 +1,742 @@
+[
+  {
+    "file": "20260804T113124Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'int'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'float'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'str'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'list'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'str'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'float'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'int'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113124Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'bool'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'int'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'list'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'str'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'float'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'int'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'float'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'str'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113608Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'bool'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113916Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'int'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113916Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'str'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113916Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'NoneType'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113916Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "<class 'float'>",
+    "question_is_template": false,
+    "adjudication": "rule_collision"
+  },
+  {
+    "file": "20260804T113916Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T113916Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T113916Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T113916Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T113916Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114059Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114252Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114450Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114450Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114450Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114450Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114450Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114640Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114640Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114640Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114851Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114909Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114947Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114947Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 0,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114947Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114947Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T114947Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 4,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T115022Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 1,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T115022Z_v1_production.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T115022Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T115022Z_v2_no_antirepetition.json",
+    "level": "beginner",
+    "q_index": 3,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  },
+  {
+    "file": "20260804T115022Z_v3_no_scope_constraint.json",
+    "level": "beginner",
+    "q_index": 2,
+    "field": "choice",
+    "term": "class ",
+    "text": "It is a syntax rule that applies only to class inheritance.",
+    "question_is_template": true,
+    "adjudication": "resource_defect"
+  }
+]

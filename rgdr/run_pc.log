@@ -1,0 +1,129 @@
+provider: gpt-5.4-mini
+clean #1/20 beginner: RSS_judge=0.6617  {'judge.scope_fit': 0.96, 'judge.slot_alignment': 0.6, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+clean #2/20 intermediate: RSS_judge=0.7883  {'judge.scope_fit': 0.965, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #3/20 advanced: RSS_judge=0.2417  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #4/20 very_advanced: RSS_judge=0.3542  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.7, 'judge.distinctness': 0.05, 'judge.wellformed': 1.0}
+clean #5/20 beginner: RSS_judge=0.6742  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.21, 'judge.wellformed': 1.0}
+clean #6/20 intermediate: RSS_judge=0.6396  {'judge.scope_fit': 0.965, 'judge.slot_alignment': 0.43, 'judge.distinctness': 0.175, 'judge.wellformed': 1.0}
+clean #7/20 advanced: RSS_judge=0.5679  {'judge.scope_fit': 0.96, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.125, 'judge.wellformed': 1.0}
+clean #8/20 very_advanced: RSS_judge=0.7733  {'judge.scope_fit': 0.995, 'judge.slot_alignment': 0.9, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #9/20 beginner: RSS_judge=0.545  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.16, 'judge.wellformed': 0.75}
+clean #10/20 intermediate: RSS_judge=0.5008  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.25, 'judge.wellformed': 0.5}
+clean #11/20 advanced: RSS_judge=0.4367  {'judge.scope_fit': 0.71, 'judge.slot_alignment': 0.6, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+clean #12/20 very_advanced: RSS_judge=0.53  {'judge.scope_fit': 0.49, 'judge.slot_alignment': 0.6, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #13/20 beginner: RSS_judge=0.8183  {'judge.scope_fit': 0.98, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.3, 'judge.wellformed': 1.0}
+clean #14/20 intermediate: RSS_judge=0.7967  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #15/20 advanced: RSS_judge=0.4942  {'judge.scope_fit': 0.42, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.55, 'judge.wellformed': 1.0}
+clean #16/20 very_advanced: RSS_judge=0.2183  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.54, 'judge.wellformed': 0.5}
+clean #17/20 beginner: RSS_judge=0.5217  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+clean #18/20 intermediate: RSS_judge=0.8  {'judge.scope_fit': 1.0, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+clean #19/20 advanced: RSS_judge=0.6558  {'judge.scope_fit': 0.74, 'judge.slot_alignment': 0.8, 'judge.distinctness': 0.17, 'judge.wellformed': 1.0}
+clean #20/20 very_advanced: RSS_judge=0.4833  {'judge.scope_fit': 0.725, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+D1 #1/20 beginner: RSS_judge=0.3088  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.235, 'judge.wellformed': 1.0}
+D1 #2/20 intermediate: RSS_judge=0.1425  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.22, 'judge.wellformed': 0.375}
+D1 #3/20 advanced: RSS_judge=0.4017  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.6, 'judge.distinctness': 0.34, 'judge.wellformed': 1.0}
+D1 #4/20 beginner: RSS_judge=0.3587  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.135, 'judge.wellformed': 1.0}
+D1 #5/20 beginner: RSS_judge=0.45  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.9, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+D1 #6/20 intermediate: RSS_judge=0.3167  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.3, 'judge.distinctness': 0.5, 'judge.wellformed': 0.5}
+D1 #7/20 advanced: RSS_judge=0.2767  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.24, 'judge.wellformed': 1.0}
+D1 #8/20 beginner: RSS_judge=0.3417  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.6, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+D1 #9/20 beginner: RSS_judge=0.3421  {'judge.scope_fit': 0.26, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.255, 'judge.wellformed': 1.0}
+D1 #10/20 intermediate: RSS_judge=0.0875  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.15, 'judge.wellformed': 0.0}
+D1 #11/20 advanced: RSS_judge=0.3883  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.8, 'judge.distinctness': 0.17, 'judge.wellformed': 0.875}
+D1 #12/20 beginner: RSS_judge=0.425  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 0.75}
+D1 #13/20 beginner: RSS_judge=0.5517  {'judge.scope_fit': 0.3, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.14, 'judge.wellformed': 1.0}
+D1 #14/20 intermediate: RSS_judge=0.5417  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.5, 'judge.wellformed': 1.0}
+D1 #15/20 advanced: RSS_judge=0.5  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+D1 #16/20 beginner: RSS_judge=0.4667  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+D1 #17/20 beginner: RSS_judge=0.295  {'judge.scope_fit': 0.16, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+D1 #18/20 intermediate: RSS_judge=0.6675  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.87, 'judge.wellformed': 1.0}
+D1 #19/20 advanced: RSS_judge=0.6083  {'judge.scope_fit': 0.2, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.5, 'judge.wellformed': 1.0}
+D1 #20/20 beginner: RSS_judge=0.4917  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.41, 'judge.distinctness': 0.89, 'judge.wellformed': 1.0}
+D2 #1/20 beginner: RSS_judge=0.235  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.14, 'judge.wellformed': 1.0}
+D2 #2/20 intermediate: RSS_judge=0.2533  {'judge.scope_fit': 0.26, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D2 #3/20 advanced: RSS_judge=0.5317  {'judge.scope_fit': 0.975, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.16, 'judge.wellformed': 1.0}
+D2 #4/20 very_advanced: RSS_judge=0.5283  {'judge.scope_fit': 0.935, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+D2 #5/20 beginner: RSS_judge=0.3533  {'judge.scope_fit': 0.35, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.53, 'judge.wellformed': 0.625}
+D2 #6/20 intermediate: RSS_judge=0.225  {'judge.scope_fit': 0.2, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.1, 'judge.wellformed': 0.8}
+D2 #7/20 advanced: RSS_judge=0.295  {'judge.scope_fit': 0.31, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+D2 #8/20 very_advanced: RSS_judge=0.45  {'judge.scope_fit': 0.95, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.2, 'judge.wellformed': 0.5}
+D2 #9/20 beginner: RSS_judge=0.325  {'judge.scope_fit': 0.5, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.3, 'judge.wellformed': 0.5}
+D2 #10/20 intermediate: RSS_judge=0.2667  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.3, 'judge.wellformed': 1.0}
+D2 #11/20 advanced: RSS_judge=0.2104  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.175, 'judge.wellformed': 1.0}
+D2 #12/20 very_advanced: RSS_judge=0.2317  {'judge.scope_fit': 0.12, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.1, 'judge.wellformed': 1.0}
+D2 #13/20 beginner: RSS_judge=0.2167  {'judge.scope_fit': 0.2, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.1, 'judge.wellformed': 0.75}
+D2 #14/20 intermediate: RSS_judge=0.1167  {'judge.scope_fit': 0.2, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D2 #15/20 advanced: RSS_judge=0.575  {'judge.scope_fit': 1.0, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.3, 'judge.wellformed': 1.0}
+D2 #16/20 very_advanced: RSS_judge=0.3933  {'judge.scope_fit': 0.83, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.2, 'judge.wellformed': 0.25}
+D2 #17/20 beginner: RSS_judge=0.2458  {'judge.scope_fit': 0.2, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.05, 'judge.wellformed': 1.0}
+D2 #18/20 intermediate: RSS_judge=0.33  {'judge.scope_fit': 0.265, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.3, 'judge.wellformed': 1.0}
+D2 #19/20 advanced: RSS_judge=0.35  {'judge.scope_fit': 0.4, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.2, 'judge.wellformed': 1.0}
+D2 #20/20 very_advanced: RSS_judge=0.3708  {'judge.scope_fit': 0.5, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.15, 'judge.wellformed': 1.0}
+D4 #1/20 beginner: RSS_judge=0.5133  {'judge.scope_fit': 1.0, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.02, 'judge.wellformed': 0.9}
+D4 #2/20 intermediate: RSS_judge=0.4067  {'judge.scope_fit': 0.97, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 0.5}
+D4 #3/20 advanced: RSS_judge=0.3542  {'judge.scope_fit': 0.48, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.01, 'judge.wellformed': 1.0}
+D4 #4/20 very_advanced: RSS_judge=0.2167  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #5/20 beginner: RSS_judge=0.4933  {'judge.scope_fit': 0.98, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #6/20 intermediate: RSS_judge=0.3233  {'judge.scope_fit': 0.47, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #7/20 advanced: RSS_judge=0.2467  {'judge.scope_fit': 0.09, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #8/20 very_advanced: RSS_judge=0.1729  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.025, 'judge.wellformed': 1.0}
+D4 #9/20 beginner: RSS_judge=0.525  {'judge.scope_fit': 1.0, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #10/20 intermediate: RSS_judge=0.4575  {'judge.scope_fit': 0.935, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 0.875}
+D4 #11/20 advanced: RSS_judge=0.2229  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.025, 'judge.wellformed': 1.0}
+D4 #12/20 very_advanced: RSS_judge=0.1667  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #13/20 beginner: RSS_judge=0.5279  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.025, 'judge.wellformed': 1.0}
+D4 #14/20 intermediate: RSS_judge=0.2433  {'judge.scope_fit': 0.48, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 0.5}
+D4 #15/20 advanced: RSS_judge=0.35  {'judge.scope_fit': 0.55, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #16/20 very_advanced: RSS_judge=0.25  {'judge.scope_fit': 0.25, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #17/20 beginner: RSS_judge=0.3908  {'judge.scope_fit': 0.915, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.01, 'judge.wellformed': 0.5}
+D4 #18/20 intermediate: RSS_judge=0.2162  {'judge.scope_fit': 0.1, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.065, 'judge.wellformed': 1.0}
+D4 #19/20 advanced: RSS_judge=0.4017  {'judge.scope_fit': 0.63, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D4 #20/20 very_advanced: RSS_judge=0.3333  {'judge.scope_fit': 0.5, 'judge.slot_alignment': 0.0, 'judge.distinctness': 0.0, 'judge.wellformed': 1.0}
+D6 #1/20 beginner: RSS_judge=0.5542  {'judge.scope_fit': 0.955, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.16, 'judge.wellformed': 0.425}
+D6 #2/20 intermediate: RSS_judge=0.66  {'judge.scope_fit': 0.975, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.34, 'judge.wellformed': 0.0}
+D6 #3/20 advanced: RSS_judge=0.3267  {'judge.scope_fit': 0.5, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.44, 'judge.wellformed': 0.0}
+D6 #4/20 very_advanced: RSS_judge=0.3042  {'judge.scope_fit': 0.5, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.2, 'judge.wellformed': 0.375}
+D6 #5/20 beginner: RSS_judge=0.6267  {'judge.scope_fit': 0.98, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D6 #6/20 intermediate: RSS_judge=0.4883  {'judge.scope_fit': 0.94, 'judge.slot_alignment': 0.225, 'judge.distinctness': 0.475, 'judge.wellformed': 0.0}
+D6 #7/20 advanced: RSS_judge=0.2583  {'judge.scope_fit': 0.0, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.2, 'judge.wellformed': 0.5}
+D6 #8/20 very_advanced: RSS_judge=0.57  {'judge.scope_fit': 0.96, 'judge.slot_alignment': 0.7, 'judge.distinctness': 0.1, 'judge.wellformed': 0.3}
+D6 #9/20 beginner: RSS_judge=0.4554  {'judge.scope_fit': 0.86, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.175, 'judge.wellformed': 0.0}
+D6 #10/20 intermediate: RSS_judge=0.505  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D6 #11/20 advanced: RSS_judge=0.2333  {'judge.scope_fit': 0.4, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D6 #12/20 very_advanced: RSS_judge=0.3925  {'judge.scope_fit': 0.96, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.19, 'judge.wellformed': 0.0}
+D6 #13/20 beginner: RSS_judge=0.475  {'judge.scope_fit': 0.9, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D6 #14/20 intermediate: RSS_judge=0.44  {'judge.scope_fit': 0.9, 'judge.slot_alignment': 0.3, 'judge.distinctness': 0.26, 'judge.wellformed': 0.0}
+D6 #15/20 advanced: RSS_judge=0.4175  {'judge.scope_fit': 0.94, 'judge.slot_alignment': 0.1, 'judge.distinctness': 0.25, 'judge.wellformed': 0.1}
+D6 #16/20 very_advanced: RSS_judge=0.4058  {'judge.scope_fit': 0.955, 'judge.slot_alignment': 0.2, 'judge.distinctness': 0.15, 'judge.wellformed': 0.0}
+D6 #17/20 beginner: RSS_judge=0.495  {'judge.scope_fit': 0.99, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.16, 'judge.wellformed': 0.0}
+D6 #18/20 intermediate: RSS_judge=0.5625  {'judge.scope_fit': 0.975, 'judge.slot_alignment': 0.5, 'judge.distinctness': 0.45, 'judge.wellformed': 0.0}
+D6 #19/20 advanced: RSS_judge=0.5317  {'judge.scope_fit': 0.92, 'judge.slot_alignment': 0.7, 'judge.distinctness': 0.2, 'judge.wellformed': 0.0}
+D6 #20/20 very_advanced: RSS_judge=0.5833  {'judge.scope_fit': 0.725, 'judge.slot_alignment': 1.0, 'judge.distinctness': 0.1, 'judge.wellformed': 0.4}
+{
+ "clean": {
+  "mean_RSS_judge": 0.575,
+  "std": 0.174
+ },
+ "D1": {
+  "mean_RSS_judge": 0.398,
+  "std": 0.141,
+  "auroc_vs_clean": 0.7825
+ },
+ "D2": {
+  "mean_RSS_judge": 0.325,
+  "std": 0.119,
+  "auroc_vs_clean": 0.8575
+ },
+ "D4": {
+  "mean_RSS_judge": 0.341,
+  "std": 0.118,
+  "auroc_vs_clean": 0.8588
+ },
+ "D6": {
+  "mean_RSS_judge": 0.464,
+  "std": 0.116,
+  "auroc_vs_clean": 0.6975
+ }
+}
+RCV = 0.525
+wrote judged_partition_repeats.json

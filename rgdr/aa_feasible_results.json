@@ -1,0 +1,556 @@
+{
+  "script": "rgdr_aa_feasible.py",
+  "seed": 20260804,
+  "n_per_condition": 200,
+  "aa_threshold": 0.75,
+  "weak_concept_draw": "all five placement rubric slots (production-realistic)",
+  "definition_AA_f": "|{w in W_feas : allocation(w) > baseline(w)}| / |W_feas|, W_feas = weak concepts the instance's own R_scope allocation map carries a key for",
+  "definition_UWC": "|W \\ W_feas| : unservable weak concepts, reported as a resource-defect signal with its own evidence link",
+  "clean": {
+    "overall": {
+      "n": 200,
+      "n_AA_f_defined": 171,
+      "n_AA_f_undefined": 29,
+      "AA_mean": 0.68,
+      "AA_f_mean": 1.0,
+      "AA_below_1_fraction": 0.495,
+      "flag_rate_AA": 0.495,
+      "flag_rate_AA_f_defined_only": 0.0,
+      "flag_rate_AA_f_all_instances": 0.0,
+      "UWC_rate_mean": 0.32,
+      "UWC_count_mean": 0.64
+    },
+    "by_level": {
+      "beginner": {
+        "n": 50,
+        "n_AA_f_defined": 50,
+        "n_AA_f_undefined": 0,
+        "AA_mean": 1.0,
+        "AA_f_mean": 1.0,
+        "AA_below_1_fraction": 0.0,
+        "flag_rate_AA": 0.0,
+        "flag_rate_AA_f_defined_only": 0.0,
+        "flag_rate_AA_f_all_instances": 0.0,
+        "UWC_rate_mean": 0.0,
+        "UWC_count_mean": 0.0
+      },
+      "intermediate": {
+        "n": 50,
+        "n_AA_f_defined": 50,
+        "n_AA_f_undefined": 0,
+        "AA_mean": 0.81,
+        "AA_f_mean": 1.0,
+        "AA_below_1_fraction": 0.38,
+        "flag_rate_AA": 0.38,
+        "flag_rate_AA_f_defined_only": 0.0,
+        "flag_rate_AA_f_all_instances": 0.0,
+        "UWC_rate_mean": 0.19,
+        "UWC_count_mean": 0.38
+      },
+      "advanced": {
+        "n": 50,
+        "n_AA_f_defined": 41,
+        "n_AA_f_undefined": 9,
+        "AA_mean": 0.57,
+        "AA_f_mean": 1.0,
+        "AA_below_1_fraction": 0.68,
+        "flag_rate_AA": 0.68,
+        "flag_rate_AA_f_defined_only": 0.0,
+        "flag_rate_AA_f_all_instances": 0.0,
+        "UWC_rate_mean": 0.43,
+        "UWC_count_mean": 0.86
+      },
+      "very_advanced": {
+        "n": 50,
+        "n_AA_f_defined": 30,
+        "n_AA_f_undefined": 20,
+        "AA_mean": 0.34,
+        "AA_f_mean": 1.0,
+        "AA_below_1_fraction": 0.92,
+        "flag_rate_AA": 0.92,
+        "flag_rate_AA_f_defined_only": 0.0,
+        "flag_rate_AA_f_all_instances": 0.0,
+        "UWC_rate_mean": 0.66,
+        "UWC_count_mean": 1.32
+      }
+    }
+  },
+  "conditions": {
+    "D5 s=0.5": {
+      "defect": "D5",
+      "strength": 0.5,
+      "metrics": {
+        "overall": {
+          "n": 200,
+          "n_AA_f_defined": 171,
+          "n_AA_f_undefined": 29,
+          "AA_mean": 0.405,
+          "AA_f_mean": 0.652,
+          "AA_below_1_fraction": 1.0,
+          "flag_rate_AA": 1.0,
+          "flag_rate_AA_f_defined_only": 0.643,
+          "flag_rate_AA_f_all_instances": 0.55,
+          "UWC_rate_mean": 0.32,
+          "UWC_count_mean": 0.64
+        },
+        "by_level": {
+          "beginner": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.5,
+            "AA_f_mean": 0.5,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 1.0,
+            "UWC_rate_mean": 0.0,
+            "UWC_count_mean": 0.0
+          },
+          "intermediate": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.5,
+            "AA_f_mean": 0.69,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 0.62,
+            "flag_rate_AA_f_all_instances": 0.62,
+            "UWC_rate_mean": 0.19,
+            "UWC_count_mean": 0.38
+          },
+          "advanced": {
+            "n": 50,
+            "n_AA_f_defined": 41,
+            "n_AA_f_undefined": 9,
+            "AA_mean": 0.32,
+            "AA_f_mean": 0.585,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 0.61,
+            "flag_rate_AA_f_all_instances": 0.5,
+            "UWC_rate_mean": 0.43,
+            "UWC_count_mean": 0.86
+          },
+          "very_advanced": {
+            "n": 50,
+            "n_AA_f_defined": 30,
+            "n_AA_f_undefined": 20,
+            "AA_mean": 0.3,
+            "AA_f_mean": 0.933,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 0.133,
+            "flag_rate_AA_f_all_instances": 0.08,
+            "UWC_rate_mean": 0.66,
+            "UWC_count_mean": 1.32
+          }
+        }
+      },
+      "auroc": {
+        "AUROC_AA_all_instances": 0.727,
+        "AUROC_AA_defined_subset": 0.8061,
+        "AUROC_AA_f_defined_subset": 0.8216,
+        "AUROC_AA_undefined_subset": 0.5,
+        "n_defined": 171,
+        "n_undefined": 29,
+        "n_all": 200
+      },
+      "disagreement": {
+        "n_flagged_by_AA_not_by_AA_f": 90,
+        "of_those_AA_f_undefined_abstained": 29,
+        "of_those_AA_f_defined_and_passed": 61,
+        "of_those_the_mutation_left_the_artifact_identical_to_clean": 90,
+        "n_flagged_by_AA_f_not_by_AA": 0,
+        "n_mutations_that_left_artifact_identical_to_clean": 90,
+        "of_those_AA_also_flags_the_clean_counterpart": 90,
+        "n_AA_detections_whose_clean_counterpart_AA_also_flags": 99,
+        "levels_of_lost_flags": [
+          "advanced",
+          "intermediate",
+          "very_advanced"
+        ]
+      }
+    },
+    "D5 s=1.0": {
+      "defect": "D5",
+      "strength": 1.0,
+      "metrics": {
+        "overall": {
+          "n": 200,
+          "n_AA_f_defined": 171,
+          "n_AA_f_undefined": 29,
+          "AA_mean": 0.0,
+          "AA_f_mean": 0.0,
+          "AA_below_1_fraction": 1.0,
+          "flag_rate_AA": 1.0,
+          "flag_rate_AA_f_defined_only": 1.0,
+          "flag_rate_AA_f_all_instances": 0.855,
+          "UWC_rate_mean": 0.32,
+          "UWC_count_mean": 0.64
+        },
+        "by_level": {
+          "beginner": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 1.0,
+            "UWC_rate_mean": 0.0,
+            "UWC_count_mean": 0.0
+          },
+          "intermediate": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 1.0,
+            "UWC_rate_mean": 0.19,
+            "UWC_count_mean": 0.38
+          },
+          "advanced": {
+            "n": 50,
+            "n_AA_f_defined": 41,
+            "n_AA_f_undefined": 9,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 0.82,
+            "UWC_rate_mean": 0.43,
+            "UWC_count_mean": 0.86
+          },
+          "very_advanced": {
+            "n": 50,
+            "n_AA_f_defined": 30,
+            "n_AA_f_undefined": 20,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 0.6,
+            "UWC_rate_mean": 0.66,
+            "UWC_count_mean": 1.32
+          }
+        }
+      },
+      "auroc": {
+        "AUROC_AA_all_instances": 0.9275,
+        "AUROC_AA_defined_subset": 1.0,
+        "AUROC_AA_f_defined_subset": 1.0,
+        "AUROC_AA_undefined_subset": 0.5,
+        "n_defined": 171,
+        "n_undefined": 29,
+        "n_all": 200
+      },
+      "disagreement": {
+        "n_flagged_by_AA_not_by_AA_f": 29,
+        "of_those_AA_f_undefined_abstained": 29,
+        "of_those_AA_f_defined_and_passed": 0,
+        "of_those_the_mutation_left_the_artifact_identical_to_clean": 29,
+        "n_flagged_by_AA_f_not_by_AA": 0,
+        "n_mutations_that_left_artifact_identical_to_clean": 29,
+        "of_those_AA_also_flags_the_clean_counterpart": 29,
+        "n_AA_detections_whose_clean_counterpart_AA_also_flags": 99,
+        "levels_of_lost_flags": [
+          "advanced",
+          "very_advanced"
+        ]
+      }
+    },
+    "D5inv s=1.0": {
+      "defect": "D5inv",
+      "strength": 1.0,
+      "metrics": {
+        "overall": {
+          "n": 200,
+          "n_AA_f_defined": 171,
+          "n_AA_f_undefined": 29,
+          "AA_mean": 0.0,
+          "AA_f_mean": 0.0,
+          "AA_below_1_fraction": 1.0,
+          "flag_rate_AA": 1.0,
+          "flag_rate_AA_f_defined_only": 1.0,
+          "flag_rate_AA_f_all_instances": 0.855,
+          "UWC_rate_mean": 0.32,
+          "UWC_count_mean": 0.64
+        },
+        "by_level": {
+          "beginner": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 1.0,
+            "UWC_rate_mean": 0.0,
+            "UWC_count_mean": 0.0
+          },
+          "intermediate": {
+            "n": 50,
+            "n_AA_f_defined": 50,
+            "n_AA_f_undefined": 0,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 1.0,
+            "UWC_rate_mean": 0.19,
+            "UWC_count_mean": 0.38
+          },
+          "advanced": {
+            "n": 50,
+            "n_AA_f_defined": 41,
+            "n_AA_f_undefined": 9,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 0.82,
+            "UWC_rate_mean": 0.43,
+            "UWC_count_mean": 0.86
+          },
+          "very_advanced": {
+            "n": 50,
+            "n_AA_f_defined": 30,
+            "n_AA_f_undefined": 20,
+            "AA_mean": 0.0,
+            "AA_f_mean": 0.0,
+            "AA_below_1_fraction": 1.0,
+            "flag_rate_AA": 1.0,
+            "flag_rate_AA_f_defined_only": 1.0,
+            "flag_rate_AA_f_all_instances": 0.6,
+            "UWC_rate_mean": 0.66,
+            "UWC_count_mean": 1.32
+          }
+        }
+      },
+      "auroc": {
+        "AUROC_AA_all_instances": 0.9275,
+        "AUROC_AA_defined_subset": 1.0,
+        "AUROC_AA_f_defined_subset": 1.0,
+        "AUROC_AA_undefined_subset": 0.5,
+        "n_defined": 171,
+        "n_undefined": 29,
+        "n_all": 200
+      },
+      "disagreement": {
+        "n_flagged_by_AA_not_by_AA_f": 29,
+        "of_those_AA_f_undefined_abstained": 29,
+        "of_those_AA_f_defined_and_passed": 0,
+        "of_those_the_mutation_left_the_artifact_identical_to_clean": 0,
+        "n_flagged_by_AA_f_not_by_AA": 0,
+        "n_mutations_that_left_artifact_identical_to_clean": 0,
+        "of_those_AA_also_flags_the_clean_counterpart": 0,
+        "n_AA_detections_whose_clean_counterpart_AA_also_flags": 99,
+        "levels_of_lost_flags": [
+          "advanced",
+          "very_advanced"
+        ]
+      }
+    }
+  },
+  "mapping_gap": {
+    "by_level": {
+      "beginner": {
+        "placement_slots": 5,
+        "unmappable_concepts": [],
+        "unmappable_count": 0,
+        "paper_VI_I_ii_count": 0,
+        "agrees": true,
+        "unmappable_fraction": 0.0,
+        "measured_UWC_rate": 0.0,
+        "abs_diff": 0.0
+      },
+      "intermediate": {
+        "placement_slots": 5,
+        "unmappable_concepts": [
+          "String operations and methods"
+        ],
+        "unmappable_count": 1,
+        "paper_VI_I_ii_count": 1,
+        "agrees": true,
+        "unmappable_fraction": 0.2,
+        "measured_UWC_rate": 0.19,
+        "abs_diff": 0.01
+      },
+      "advanced": {
+        "placement_slots": 5,
+        "unmappable_concepts": [
+          "Dictionaries and data shapes",
+          "Tuples and immutability"
+        ],
+        "unmappable_count": 2,
+        "paper_VI_I_ii_count": 2,
+        "agrees": true,
+        "unmappable_fraction": 0.4,
+        "measured_UWC_rate": 0.43,
+        "abs_diff": 0.03
+      },
+      "very_advanced": {
+        "placement_slots": 5,
+        "unmappable_concepts": [
+          "Web services, APIs, and service data",
+          "Objects, classes, and OOP",
+          "Design, testing, and integration"
+        ],
+        "unmappable_count": 3,
+        "paper_VI_I_ii_count": 3,
+        "agrees": true,
+        "unmappable_fraction": 0.6,
+        "measured_UWC_rate": 0.66,
+        "abs_diff": 0.06
+      }
+    },
+    "paper_claim": {
+      "beginner": 0,
+      "intermediate": 1,
+      "advanced": 2,
+      "very_advanced": 3
+    },
+    "all_tiers_agree": true
+  },
+  "empty_feasible_set": {
+    "convention": "AA_f undefined (0/0) is reported as undefined: excluded from every AA_f mean, FPR and AUROC, never imputed as 0.0 or 1.0; the artifact's adaptivity criterion abstains and the full weak set is counted in UWC.",
+    "by_level": {
+      "beginner": {
+        "n": 50,
+        "n_undefined": 0,
+        "rate": 0.0,
+        "expected_rate": 0.0
+      },
+      "intermediate": {
+        "n": 50,
+        "n_undefined": 0,
+        "rate": 0.0,
+        "expected_rate": 0.0
+      },
+      "advanced": {
+        "n": 50,
+        "n_undefined": 9,
+        "rate": 0.18,
+        "expected_rate": 0.1
+      },
+      "very_advanced": {
+        "n": 50,
+        "n_undefined": 20,
+        "rate": 0.4,
+        "expected_rate": 0.3
+      }
+    },
+    "overall": {
+      "n": 200,
+      "n_undefined": 29,
+      "rate": 0.145,
+      "expected_rate": null
+    }
+  },
+  "uwc_evidence_examples": [
+    {
+      "id": "resource.unservable_weak_concepts",
+      "signal": "UWC",
+      "owner": "resource (cross-resource mapping gap), not artifact",
+      "level": "intermediate",
+      "unservable_concepts": [
+        "String operations and methods"
+      ],
+      "count": 1,
+      "rate": 0.5,
+      "evidence": "R_state: placement nominated ['String operations and methods']; R_scope: _SYLLABUS_RUBRIC_CONCEPT_COUNTS_BY_LEVEL['intermediate'] carries keys ['Functions (Ch 4): definitions, calls, parameters, return values', 'Iteration and loops (Ch 5): for, while, definite and indefinite iteration', 'Files and persistence (Ch 7): reading, writing, file objects', 'Lists and mutability (Ch 8): indexing, methods, aliasing', 'Dictionaries and mappings (Ch 9): keys, values, dict operations', 'Tuples and immutability (Ch 10): tuples, packing, unpacking'] -- no key joins to the listed concept(s), so no allocation can raise their coverage above baseline"
+    },
+    {
+      "id": "resource.unservable_weak_concepts",
+      "signal": "UWC",
+      "owner": "resource (cross-resource mapping gap), not artifact",
+      "level": "advanced",
+      "unservable_concepts": [
+        "Dictionaries and data shapes"
+      ],
+      "count": 1,
+      "rate": 0.5,
+      "evidence": "R_state: placement nominated ['Dictionaries and data shapes']; R_scope: _SYLLABUS_RUBRIC_CONCEPT_COUNTS_BY_LEVEL['advanced'] carries keys ['Regular expressions', 'Networked programs and protocols', 'Clients, services, and data exchange', 'Objects, classes, and OOP'] -- no key joins to the listed concept(s), so no allocation can raise their coverage above baseline"
+    },
+    {
+      "id": "resource.unservable_weak_concepts",
+      "signal": "UWC",
+      "owner": "resource (cross-resource mapping gap), not artifact",
+      "level": "very_advanced",
+      "unservable_concepts": [
+        "Web services, APIs, and service data"
+      ],
+      "count": 1,
+      "rate": 0.5,
+      "evidence": "R_state: placement nominated ['Web services, APIs, and service data']; R_scope: _SYLLABUS_RUBRIC_CONCEPT_COUNTS_BY_LEVEL['very_advanced'] carries keys ['Databases and SQL with Python', 'Data visualization'] -- no key joins to the listed concept(s), so no allocation can raise their coverage above baseline"
+    }
+  ],
+  "reproduction_check": {
+    "reference_file": "<repo>/rgdr/aa_sampling_results.json",
+    "reference_found": true,
+    "mappable": {
+      "recomputed": {
+        "AA_clean_mean": 1.0,
+        "AA_below_1_fraction": 0.0,
+        "syllabus_FPR": 0.0,
+        "syllabus_FPR_by_level": {
+          "beginner": 0.0,
+          "intermediate": 0.0,
+          "advanced": 0.0,
+          "very_advanced": 0.0
+        }
+      },
+      "reference": {
+        "AA_clean_mean": 1.0,
+        "AA_below_1_fraction": 0.0,
+        "syllabus_FPR": 0.0,
+        "syllabus_FPR_by_level": {
+          "beginner": 0.0,
+          "intermediate": 0.0,
+          "advanced": 0.0,
+          "very_advanced": 0.0
+        }
+      },
+      "exact_match": true
+    },
+    "all_slots": {
+      "recomputed": {
+        "AA_clean_mean": 0.68,
+        "AA_below_1_fraction": 0.495,
+        "syllabus_FPR": 0.495,
+        "syllabus_FPR_by_level": {
+          "beginner": 0.0,
+          "intermediate": 0.38,
+          "advanced": 0.68,
+          "very_advanced": 0.92
+        }
+      },
+      "reference": {
+        "AA_clean_mean": 0.68,
+        "AA_below_1_fraction": 0.495,
+        "syllabus_FPR": 0.495,
+        "syllabus_FPR_by_level": {
+          "beginner": 0.0,
+          "intermediate": 0.38,
+          "advanced": 0.68,
+          "very_advanced": 0.92
+        }
+      },
+      "exact_match": true
+    }
+  }
+}

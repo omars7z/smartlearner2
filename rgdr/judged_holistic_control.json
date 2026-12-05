@@ -1,0 +1,1045 @@
+{
+  "model": "gpt-5.4-mini",
+  "protocol": "holistic, single call, no evidence",
+  "seed": 20260804,
+  "n_per_condition": 20,
+  "repeats": 1,
+  "conditions": {
+    "clean": {
+      "mean_RSS_judge": 0.194,
+      "std": 0.158,
+      "scores": [
+        0.18,
+        0.42,
+        0.14,
+        0.18,
+        0.08,
+        0.03,
+        0.14,
+        0.72,
+        0.12,
+        0.08,
+        0.12,
+        0.34,
+        0.34,
+        0.14,
+        0.28,
+        0.08,
+        0.18,
+        0.06,
+        0.18,
+        0.06
+      ]
+    },
+    "D1": {
+      "mean_RSS_judge": 0.214,
+      "std": 0.122,
+      "scores": [
+        0.12,
+        0.12,
+        0.32,
+        0.12,
+        0.55,
+        0.22,
+        0.33,
+        0.48,
+        0.08,
+        0.11,
+        0.22,
+        0.18,
+        0.14,
+        0.14,
+        0.16,
+        0.18,
+        0.32,
+        0.14,
+        0.18,
+        0.18
+      ],
+      "auroc_vs_clean": 0.4025
+    },
+    "D2": {
+      "mean_RSS_judge": 0.177,
+      "std": 0.112,
+      "scores": [
+        0.28,
+        0.05,
+        0.08,
+        0.11,
+        0.34,
+        0.12,
+        0.12,
+        0.2,
+        0.08,
+        0.24,
+        0.22,
+        0.08,
+        0.08,
+        0.14,
+        0.18,
+        0.05,
+        0.18,
+        0.34,
+        0.49,
+        0.17
+      ],
+      "auroc_vs_clean": 0.5
+    },
+    "D4": {
+      "mean_RSS_judge": 0.088,
+      "std": 0.041,
+      "scores": [
+        0.07,
+        0.02,
+        0.17,
+        0.06,
+        0.08,
+        0.12,
+        0.08,
+        0.18,
+        0.12,
+        0.08,
+        0.06,
+        0.04,
+        0.08,
+        0.03,
+        0.12,
+        0.05,
+        0.12,
+        0.12,
+        0.08,
+        0.08
+      ],
+      "auroc_vs_clean": 0.7612
+    },
+    "D6": {
+      "mean_RSS_judge": 0.136,
+      "std": 0.068,
+      "scores": [
+        0.12,
+        0.12,
+        0.16,
+        0.02,
+        0.18,
+        0.08,
+        0.22,
+        0.08,
+        0.08,
+        0.05,
+        0.08,
+        0.08,
+        0.14,
+        0.18,
+        0.14,
+        0.22,
+        0.12,
+        0.32,
+        0.14,
+        0.18
+      ],
+      "auroc_vs_clean": 0.5775
+    }
+  },
+  "records": [
+    {
+      "condition": "clean",
+      "trial": 0,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 1,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.42
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 2,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 3,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 4,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 5,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.03
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 6,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 7,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.72
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 8,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 9,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 10,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 11,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.34
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 12,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.34
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 13,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 14,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.28
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 15,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 16,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 17,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.06
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 18,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 19,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.06
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 0,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 1,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 2,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.32
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 3,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 4,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.55
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 5,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.22
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 6,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.33
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 7,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.48
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 8,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 9,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.11
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 10,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.22
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 11,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 12,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 13,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 14,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.16
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 15,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 16,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.32
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 17,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 18,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 19,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 0,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.28
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 1,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.05
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 2,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 3,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.11
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 4,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.34
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 5,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 6,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 7,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 8,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 9,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.24
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 10,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.22
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 11,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 12,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 13,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 14,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 15,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.05
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 16,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 17,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.34
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 18,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.49
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 19,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.17
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 0,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.07
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 1,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.02
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 2,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.17
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 3,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.06
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 4,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 5,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 6,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 7,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 8,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 9,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 10,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.06
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 11,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.04
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 12,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 13,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.03
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 14,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 15,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.05
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 16,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 17,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 18,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 19,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 0,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 1,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 2,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.16
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 3,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.02
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 4,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 5,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 6,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.22
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 7,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 8,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 9,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.05
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 10,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 11,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 12,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 13,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.18
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 14,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 15,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.22
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 16,
+      "criterion": "holistic",
+      "level": "beginner",
+      "scores": [
+        0.12
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 17,
+      "criterion": "holistic",
+      "level": "intermediate",
+      "scores": [
+        0.32
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 18,
+      "criterion": "holistic",
+      "level": "advanced",
+      "scores": [
+        0.14
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 19,
+      "criterion": "holistic",
+      "level": "very_advanced",
+      "scores": [
+        0.18
+      ]
+    }
+  ]
+}

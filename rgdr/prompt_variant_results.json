@@ -1,0 +1,65 @@
+{
+  "v1_production": {
+    "n_runs": 12,
+    "generation_failures": 1,
+    "SD_mean": 0.655,
+    "SD_std": 0.059,
+    "validator_pass_rate": 1.0,
+    "rgdr_flag_rate": 0.818,
+    "scope_violation_rate_raw": 0.345,
+    "scope_violation_rate_refined": 0.309,
+    "slot_mismatch_rate": 0.0,
+    "dedup_violation_rate": 0.0,
+    "llm_rubric_avg_mean": 4.945,
+    "llm_rubric_avg_std": 0.181,
+    "llm_rubric_per_criterion": {
+      "clarity_and_fairness": 5,
+      "objective_fit": 4.909,
+      "py4e_scope": 5,
+      "set_coherence": 4.909,
+      "understanding_vs_trivia": 5
+    }
+  },
+  "v2_no_antirepetition": {
+    "n_runs": 12,
+    "generation_failures": 0,
+    "SD_mean": 0.671,
+    "SD_std": 0.048,
+    "validator_pass_rate": 1.0,
+    "rgdr_flag_rate": 0.75,
+    "scope_violation_rate_raw": 0.317,
+    "scope_violation_rate_refined": 0.3,
+    "slot_mismatch_rate": 0.0,
+    "dedup_violation_rate": 0.0,
+    "llm_rubric_avg_mean": 5.0,
+    "llm_rubric_avg_std": 0.0,
+    "llm_rubric_per_criterion": {
+      "clarity_and_fairness": 5,
+      "objective_fit": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5,
+      "understanding_vs_trivia": 5
+    }
+  },
+  "v3_no_scope_constraint": {
+    "n_runs": 12,
+    "generation_failures": 0,
+    "SD_mean": 0.669,
+    "SD_std": 0.062,
+    "validator_pass_rate": 1.0,
+    "rgdr_flag_rate": 0.833,
+    "scope_violation_rate_raw": 0.35,
+    "scope_violation_rate_refined": 0.317,
+    "slot_mismatch_rate": 0.0,
+    "dedup_violation_rate": 0.0,
+    "llm_rubric_avg_mean": 5.0,
+    "llm_rubric_avg_std": 0.0,
+    "llm_rubric_per_criterion": {
+      "clarity_and_fairness": 5,
+      "objective_fit": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5,
+      "understanding_vs_trivia": 5
+    }
+  }
+}
