@@ -17,6 +17,9 @@ build/
 .env
 .env.local
 .env.*.local
+*.env
+.env.*
+!.env.example
 
 # SQLite / local data
 *.db
@@ -55,3 +58,10 @@ backend/experiments/placement_prompts/runs/
 
 # Local duplicate tree (not the repo root layout; edit backend/ and frontend/ only)
 smartlearner2/
+
+# RGDR release: keep the experiment logs (proof of runs), drop resume checkpoints
+!rgdr/*.log
+*.checkpoint.json
+
+# Local paper sources and unredacted originals (never published from here)
+rgdr-paper/
