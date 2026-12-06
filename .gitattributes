@@ -1,0 +1,7 @@
+# Excluded from `git archive` and therefore from the GitHub release zip that Zenodo archives.
+# The DL lecture slides may not be redistributed without the author's permission, and the
+# prebuilt retrieval index embeds their text (see backend/data/books/ATTRIBUTION.md).
+backend/data/books/deep_learning export-ignore
+backend/data/books/deep_learning/** export-ignore
+backend/vector_db/chunks.pkl export-ignore
+backend/vector_db/faiss.index export-ignore

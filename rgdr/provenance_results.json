@@ -1,0 +1,291 @@
+{
+  "n_sessions_total": 36,
+  "n_sessions_with_output": 35,
+  "failed_sessions": [
+    {
+      "file": "20260804T113608Z_v1_production.json",
+      "variant": "v1_production",
+      "generation_error": "AgentValidationError: Placement generator could not produce a well-formed MCQ for slot 4."
+    }
+  ],
+  "fully_live_sessions_by_variant": {
+    "v1_production": 2,
+    "v2_no_antirepetition": 3,
+    "v3_no_scope_constraint": 3
+  },
+  "question_level_fbr_by_variant": {
+    "v1_production": 0.745,
+    "v2_no_antirepetition": 0.75,
+    "v3_no_scope_constraint": 0.733
+  },
+  "live_sets": {
+    "n": 9,
+    "SD_mean": 0.621,
+    "SD_std": 0.016,
+    "dedup_flag_rate": 0.0,
+    "judge_mean": 4.933,
+    "judge_std": 0.2
+  },
+  "template_fallback_sets": {
+    "n": 26,
+    "SD_mean": 0.681,
+    "SD_std": 0.056,
+    "dedup_flag_rate": 0.0,
+    "judge_mean": 5.0,
+    "judge_std": 0.0
+  },
+  "forbidden_term_choice_flags": {
+    "total": 74,
+    "type_repr_only": 20,
+    "fallback_distractor": 54,
+    "in_mock_questions": 54,
+    "in_live_questions": 20
+  },
+  "timeline": [
+    {
+      "file": "20260804T113124Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113124Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113124Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113442Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113442Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113442Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113608Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113608Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 0.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113916Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 0.2,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113916Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T113916Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114059Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114059Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114059Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114252Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114252Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114252Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114450Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114450Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114450Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114640Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114640Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114640Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114851Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114851Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114851Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114909Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114909Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114909Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114947Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114947Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T114947Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 0.8,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T115022Z_v1_production.json",
+      "variant": "v1_production",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T115022Z_v2_no_antirepetition.json",
+      "variant": "v2_no_antirepetition",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    },
+    {
+      "file": "20260804T115022Z_v3_no_scope_constraint.json",
+      "variant": "v3_no_scope_constraint",
+      "mock_fraction": 1.0,
+      "validation_error": null,
+      "generation_error": null
+    }
+  ]
+}

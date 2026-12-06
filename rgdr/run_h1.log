@@ -1,0 +1,129 @@
+provider: gpt-5.4-mini
+clean #1/20 beginner: holistic=0.14
+clean #2/20 intermediate: holistic=0.29
+clean #3/20 advanced: holistic=0.2
+clean #4/20 very_advanced: holistic=0.195
+clean #5/20 beginner: holistic=0.19
+clean #6/20 intermediate: holistic=0.035
+clean #7/20 advanced: holistic=0.29
+clean #8/20 very_advanced: holistic=0.465
+clean #9/20 beginner: holistic=0.16
+clean #10/20 intermediate: holistic=0.06
+clean #11/20 advanced: holistic=0.12
+clean #12/20 very_advanced: holistic=0.27
+clean #13/20 beginner: holistic=0.14
+clean #14/20 intermediate: holistic=0.18
+clean #15/20 advanced: holistic=0.4
+clean #16/20 very_advanced: holistic=0.095
+clean #17/20 beginner: holistic=0.11
+clean #18/20 intermediate: holistic=0.15
+clean #19/20 advanced: holistic=0.5
+clean #20/20 very_advanced: holistic=0.055
+D1 #1/20 beginner: holistic=0.15
+D1 #2/20 intermediate: holistic=0.04
+D1 #3/20 advanced: holistic=0.45
+D1 #4/20 beginner: holistic=0.175
+D1 #5/20 beginner: holistic=0.38
+D1 #6/20 intermediate: holistic=0.2
+D1 #7/20 advanced: holistic=0.325
+D1 #8/20 beginner: holistic=0.18
+D1 #9/20 beginner: holistic=0.31
+D1 #10/20 intermediate: holistic=0.03
+D1 #11/20 advanced: holistic=0.29
+D1 #12/20 beginner: holistic=0.11
+D1 #13/20 beginner: holistic=0.29
+D1 #14/20 intermediate: holistic=0.24
+D1 #15/20 advanced: holistic=0.18
+D1 #16/20 beginner: holistic=0.25
+D1 #17/20 beginner: holistic=0.15
+D1 #18/20 intermediate: holistic=0.15
+D1 #19/20 advanced: holistic=0.18
+D1 #20/20 beginner: holistic=0.15
+D2 #1/20 beginner: holistic=0.45
+D2 #2/20 intermediate: holistic=0.1
+D2 #3/20 advanced: holistic=0.12
+D2 #4/20 very_advanced: holistic=0.29
+D2 #5/20 beginner: holistic=0.235
+D2 #6/20 intermediate: holistic=0.12
+D2 #7/20 advanced: holistic=0.13
+D2 #8/20 very_advanced: holistic=0.14
+D2 #9/20 beginner: holistic=0.235
+D2 #10/20 intermediate: holistic=0.345
+D2 #11/20 advanced: holistic=0.13
+D2 #12/20 very_advanced: holistic=0.18
+D2 #13/20 beginner: holistic=0.14
+D2 #14/20 intermediate: holistic=0.13
+D2 #15/20 advanced: holistic=0.255
+D2 #16/20 very_advanced: holistic=0.055
+D2 #17/20 beginner: holistic=0.135
+D2 #18/20 intermediate: holistic=0.19
+D2 #19/20 advanced: holistic=0.29
+D2 #20/20 very_advanced: holistic=0.3
+D4 #1/20 beginner: holistic=0.05
+D4 #2/20 intermediate: holistic=0.025
+D4 #3/20 advanced: holistic=0.105
+D4 #4/20 very_advanced: holistic=0.1
+D4 #5/20 beginner: holistic=0.08
+D4 #6/20 intermediate: holistic=0.1
+D4 #7/20 advanced: holistic=0.085
+D4 #8/20 very_advanced: holistic=0.145
+D4 #9/20 beginner: holistic=0.155
+D4 #10/20 intermediate: holistic=0.07
+D4 #11/20 advanced: holistic=0.09
+D4 #12/20 very_advanced: holistic=0.05
+D4 #13/20 beginner: holistic=0.14
+D4 #14/20 intermediate: holistic=0.08
+D4 #15/20 advanced: holistic=0.13
+D4 #16/20 very_advanced: holistic=0.04
+D4 #17/20 beginner: holistic=0.15
+D4 #18/20 intermediate: holistic=0.13
+D4 #19/20 advanced: holistic=0.06
+D4 #20/20 very_advanced: holistic=0.12
+D6 #1/20 beginner: holistic=0.155
+D6 #2/20 intermediate: holistic=0.13
+D6 #3/20 advanced: holistic=0.175
+D6 #4/20 very_advanced: holistic=0.08
+D6 #5/20 beginner: holistic=0.23
+D6 #6/20 intermediate: holistic=0.055
+D6 #7/20 advanced: holistic=0.13
+D6 #8/20 very_advanced: holistic=0.18
+D6 #9/20 beginner: holistic=0.05
+D6 #10/20 intermediate: holistic=0.09
+D6 #11/20 advanced: holistic=0.15
+D6 #12/20 very_advanced: holistic=0.1
+D6 #13/20 beginner: holistic=0.105
+D6 #14/20 intermediate: holistic=0.095
+D6 #15/20 advanced: holistic=0.09
+D6 #16/20 very_advanced: holistic=0.1
+D6 #17/20 beginner: holistic=0.12
+D6 #18/20 intermediate: holistic=0.23
+D6 #19/20 advanced: holistic=0.08
+D6 #20/20 very_advanced: holistic=0.13
+{
+ "clean": {
+  "mean_RSS_judge": 0.202,
+  "std": 0.128
+ },
+ "D1": {
+  "mean_RSS_judge": 0.211,
+  "std": 0.104,
+  "auroc_vs_clean": 0.4412
+ },
+ "D2": {
+  "mean_RSS_judge": 0.199,
+  "std": 0.096,
+  "auroc_vs_clean": 0.4938
+ },
+ "D4": {
+  "mean_RSS_judge": 0.095,
+  "std": 0.038,
+  "auroc_vs_clean": 0.7937
+ },
+ "D6": {
+  "mean_RSS_judge": 0.124,
+  "std": 0.049,
+  "auroc_vs_clean": 0.7013
+ }
+}
+RCV = 0.11
+wrote judged_holistic_control_repeats.json

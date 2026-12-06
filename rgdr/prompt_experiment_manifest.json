@@ -1,0 +1,33 @@
+{
+  "_readme": [
+    "Prompt-clause ablation manifest for the SmartLearner placement prompt harness.",
+    "Usage: copy to backend/experiments/placement_prompts/manifest.json in the",
+    "smartlearner2 repo, set GROQ_API_KEY (+ GROQ_API_KEY_VALIDATORS), then run:",
+    "  python backend/scripts/run_placement_prompt_experiments.py --evaluate",
+    "Each variant is scored by (a) the deterministic placement validator,",
+    "(b) the 5-criterion LLM rubric (evaluation_rubric.json), and can additionally",
+    "be scored with the RGDR metrics via code/rgdr_experiment.py evaluators.",
+    "Hypotheses: v2 degrades Set Diversity (defect class D4); v3 degrades Scope",
+    "Compliance / rubric-slot alignment (defect classes D1-D2) - mirroring the",
+    "resource ablation in the paper (Table: Resource ablation)."
+  ],
+  "level": "beginner",
+  "run_validator": true,
+  "run_rubric_eval": true,
+  "variants": [
+    {
+      "id": "v1_production",
+      "note": "Adopted production prompt, unchanged (baseline)."
+    },
+    {
+      "id": "v2_no_antirepetition",
+      "note": "Production prompt minus anti-repetition clauses; expect duplicate stems (D4), lower Set Diversity.",
+      "system_prompt": "Placement MCQ generator aligned to the selected track's source material. You will receive a rubric_concept in the user message: generate ONE question for THAT concept ONLY. Do NOT introduce concepts, syntax, or ideas from other levels or chapters. Strictly follow the dynamic scope and the ordered rubric_concepts list. For beginner level, avoid advanced framework/system-design topics unless explicitly included in scope. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia."
+    },
+    {
+      "id": "v3_no_scope_constraint",
+      "note": "Production prompt minus level-scope constraints; expect off-level concepts and forbidden terms (D1-D2), lower Scope Compliance.",
+      "system_prompt": "Placement MCQ generator for the selected track. You will receive a rubric_concept in the user message: generate ONE question for that concept. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia. Across the five slots, each question must use a DISTINCT scenario: different stories, code snippets, and distractors; never reuse the same question template or stem pattern."
+    }
+  ]
+}

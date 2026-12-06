@@ -1,0 +1,38 @@
+{
+  "seed": 20260804,
+  "aa_threshold": 0.75,
+  "mapping_gap_unmappable_concepts_per_level": {
+    "beginner": 0,
+    "intermediate": 1,
+    "advanced": 2,
+    "very_advanced": 3
+  },
+  "arms": {
+    "mappable": {
+      "weak_concept_pool": "syllabus-mappable concepts only (core study)",
+      "n": 200,
+      "AA_clean_mean": 1.0,
+      "AA_below_1_fraction": 0.0,
+      "syllabus_FPR": 0.0,
+      "syllabus_FPR_by_level": {
+        "beginner": 0.0,
+        "intermediate": 0.0,
+        "advanced": 0.0,
+        "very_advanced": 0.0
+      }
+    },
+    "all_slots": {
+      "weak_concept_pool": "all five placement rubric slots",
+      "n": 200,
+      "AA_clean_mean": 0.68,
+      "AA_below_1_fraction": 0.495,
+      "syllabus_FPR": 0.495,
+      "syllabus_FPR_by_level": {
+        "beginner": 0.0,
+        "intermediate": 0.38,
+        "advanced": 0.68,
+        "very_advanced": 0.92
+      }
+    }
+  }
+}

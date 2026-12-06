@@ -1,0 +1,251 @@
+{
+  "level": "beginner",
+  "forbidden": [
+    "self.",
+    "class ",
+    "__init__",
+    "asyncio",
+    "import os",
+    "sql",
+    "database",
+    "api",
+    "json.loads",
+    "regex",
+    "re.compile",
+    "urllib",
+    "socket",
+    ".cursor()",
+    "matplotlib"
+  ],
+  "slots": [
+    "Variables, values, and types",
+    "Expressions and operators",
+    "Conditionals",
+    "Strings and basic I/O",
+    "Programs, semantics, and errors"
+  ],
+  "weak": [
+    "Programs, semantics, and errors",
+    "Variables, values, and types"
+  ],
+  "q0": {
+    "question": "When working with Variables, values, and types, which choice is correct?",
+    "choices": [
+      "It focuses on the concept and applying it correctly in small Python tasks.",
+      "It can only be used after learning advanced networking topics.",
+      "It means Python programs never produce runtime errors.",
+      "It is not used in beginner-level Python at all."
+    ],
+    "correct_answer": "It focuses on the concept and applying it correctly in small Python tasks.",
+    "concept": "Variables, values, and types"
+  },
+  "syllabus": {
+    "level": "beginner",
+    "weak_concepts": [
+      "Programs, semantics, and errors",
+      "Variables, values, and types"
+    ],
+    "concept_counts": {
+      "Programs, semantics, and errors": 7,
+      "Variables, values, and types": 4,
+      "Expressions and operators": 2,
+      "Strings and basic I/O": 6,
+      "Conditionals": 4
+    },
+    "baseline_counts": {
+      "Programs, semantics, and errors": 5,
+      "Variables, values, and types": 2,
+      "Expressions and operators": 2,
+      "Strings and basic I/O": 6,
+      "Conditionals": 4
+    }
+  },
+  "lesson_src": "py4e_06_strings",
+  "rset_ids": [
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings",
+    "py4e_06_strings"
+  ],
+  "q_clean": [
+    {
+      "id": "schema.contract",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_schema: placement contract (n=5)",
+      "score": 1.0
+    },
+    {
+      "id": "scope.forbidden_terms",
+      "type": "det",
+      "weight": 2.0,
+      "evidence": "R_scope: forbidden_terms_for_level(beginner) = 15 terms",
+      "score": 1.0
+    },
+    {
+      "id": "scope.rubric_slots",
+      "type": "det",
+      "weight": 1.5,
+      "evidence": "R_scope: concepts_for_level(beginner) = 5 slots",
+      "score": 1.0
+    },
+    {
+      "id": "schema.near_duplicate_caps",
+      "type": "det",
+      "weight": 1.5,
+      "evidence": "R_schema: production caps 0.72-0.82",
+      "score": 1.0
+    },
+    {
+      "id": "judge.clarity",
+      "type": "judge",
+      "weight": 1.0,
+      "evidence": "R_scope: level descriptor; artifact stems",
+      "score": null
+    }
+  ],
+  "q_d1_stem0": "When working with Variables, values, and types, which choice is correct? (consider using class  here)",
+  "q_d1": [
+    {
+      "id": "schema.contract",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_schema: placement contract (n=5)",
+      "score": 1.0
+    },
+    {
+      "id": "scope.forbidden_terms",
+      "type": "det",
+      "weight": 2.0,
+      "evidence": "R_scope: forbidden_terms_for_level(beginner) = 15 terms",
+      "score": 0.88
+    },
+    {
+      "id": "scope.rubric_slots",
+      "type": "det",
+      "weight": 1.5,
+      "evidence": "R_scope: concepts_for_level(beginner) = 5 slots",
+      "score": 1.0
+    },
+    {
+      "id": "schema.near_duplicate_caps",
+      "type": "det",
+      "weight": 1.5,
+      "evidence": "R_schema: production caps 0.72-0.82",
+      "score": 1.0
+    },
+    {
+      "id": "judge.clarity",
+      "type": "judge",
+      "weight": 1.0,
+      "evidence": "R_scope: level descriptor; artifact stems",
+      "score": null
+    }
+  ],
+  "sy_clean": [
+    {
+      "id": "schema.structure",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_schema: syllabus contract",
+      "score": 1.0
+    },
+    {
+      "id": "state.adaptivity_alignment",
+      "type": "det",
+      "weight": 2.5,
+      "evidence": "R_state: weak concepts ['Programs, semantics, and errors', 'Variables, values, and types']; R_scope: baseline allocation",
+      "score": 1.0
+    }
+  ],
+  "sy_d5": [
+    {
+      "id": "schema.structure",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_schema: syllabus contract",
+      "score": 1.0
+    },
+    {
+      "id": "state.adaptivity_alignment",
+      "type": "det",
+      "weight": 2.5,
+      "evidence": "R_state: weak concepts ['Programs, semantics, and errors', 'Variables, values, and types']; R_scope: baseline allocation",
+      "score": 0.0
+    }
+  ],
+  "sy_d5_obj": {
+    "level": "beginner",
+    "weak_concepts": [
+      "Programs, semantics, and errors",
+      "Variables, values, and types"
+    ],
+    "concept_counts": {
+      "Programs, semantics, and errors": 5,
+      "Variables, values, and types": 2,
+      "Expressions and operators": 2,
+      "Strings and basic I/O": 6,
+      "Conditionals": 4
+    },
+    "baseline_counts": {
+      "Programs, semantics, and errors": 5,
+      "Variables, values, and types": 2,
+      "Expressions and operators": 2,
+      "Strings and basic I/O": 6,
+      "Conditionals": 4
+    }
+  },
+  "l_clean": [
+    {
+      "id": "schema.structure",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_schema: lesson contract",
+      "score": 1.0
+    },
+    {
+      "id": "scope.out_of_scope_topics",
+      "type": "det",
+      "weight": 1.5,
+      "evidence": "R_scope: lesson blocklist (4 topics)",
+      "score": 1.0
+    },
+    {
+      "id": "corpus.citation",
+      "type": "det",
+      "weight": 1.0,
+      "evidence": "R_corpus: source attribution",
+      "score": 1.0
+    },
+    {
+      "id": "corpus.grounding_fidelity",
+      "type": "det",
+      "weight": 2.5,
+      "evidence": "R_corpus: 19 chunks, tau=1.9",
+      "score": 1.0
+    },
+    {
+      "id": "judge.pedagogical_depth",
+      "type": "judge",
+      "weight": 1.0,
+      "evidence": "R_corpus: retrieved chunks",
+      "score": null
+    }
+  ],
+  "ms_per_instance_all3": 4.24
+}

@@ -1,0 +1,153 @@
+{
+  "variant_id": "v1_production",
+  "note": "Adopted production prompt, unchanged (baseline).",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": null,
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:49:47.579874+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "In a beginner Python lesson, what does Variables, values, and types usually mean?",
+        "choices": [
+          "It is not used in beginner-level Python at all.",
+          "It helps reason about Variables, values, and types while avoiding common beginner mistakes.",
+          "It replaces the need to test or debug your code.",
+          "It is only useful after learning advanced networking topics."
+        ],
+        "correct_answer": "It helps reason about Variables, values, and types while avoiding common beginner mistakes.",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "A student is reviewing Expressions and operators. Which statement is most accurate?",
+        "choices": [
+          "It is only useful after learning advanced networking topics.",
+          "It is only relevant for machine learning projects.",
+          "It is unrelated to expressions, conditions, or loops.",
+          "It describes practical use of Expressions and operators in normal Python exercises."
+        ],
+        "correct_answer": "It describes practical use of Expressions and operators in normal Python exercises.",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "When solving simple problems, how should you think about Conditionals?",
+        "choices": [
+          "It is unrelated to expressions, conditions, or loops.",
+          "It is only useful after learning advanced networking topics.",
+          "It can only be used inside web frameworks.",
+          "It describes practical use of Conditionals in normal Python exercises."
+        ],
+        "correct_answer": "It describes practical use of Conditionals in normal Python exercises.",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "A quiz asks about Strings and basic I/O. Which answer should be selected?",
+        "choices": [
+          "It is only useful after learning advanced networking topics.",
+          "It describes practical use of Strings and basic I/O in normal Python exercises.",
+          "It means Python programs never produce runtime errors.",
+          "It is not used in beginner-level Python at all."
+        ],
+        "correct_answer": "It describes practical use of Strings and basic I/O in normal Python exercises.",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "Which option best reflects how Programs, semantics, and errors works in Python?",
+        "choices": [
+          "It replaces the need to test or debug your code.",
+          "It describes practical use of Programs, semantics, and errors in normal Python exercises.",
+          "It is not used in beginner-level Python at all.",
+          "It is a syntax rule that applies only to class inheritance."
+        ],
+        "correct_answer": "It describes practical use of Programs, semantics, and errors in normal Python exercises.",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "In a beginner Python lesson, what does Variables, values, and types usually mean?",
+        "choices": [
+          "It is not used in beginner-level Python at all.",
+          "It helps reason about Variables, values, and types while avoiding common beginner mistakes.",
+          "It replaces the need to test or debug your code.",
+          "It is only useful after learning advanced networking topics."
+        ],
+        "correct_answer": "It helps reason about Variables, values, and types while avoiding common beginner mistakes.",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "A student is reviewing Expressions and operators. Which statement is most accurate?",
+        "choices": [
+          "It is only useful after learning advanced networking topics.",
+          "It is only relevant for machine learning projects.",
+          "It is unrelated to expressions, conditions, or loops.",
+          "It describes practical use of Expressions and operators in normal Python exercises."
+        ],
+        "correct_answer": "It describes practical use of Expressions and operators in normal Python exercises.",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "When solving simple problems, how should you think about Conditionals?",
+        "choices": [
+          "It is unrelated to expressions, conditions, or loops.",
+          "It is only useful after learning advanced networking topics.",
+          "It can only be used inside web frameworks.",
+          "It describes practical use of Conditionals in normal Python exercises."
+        ],
+        "correct_answer": "It describes practical use of Conditionals in normal Python exercises.",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "A quiz asks about Strings and basic I/O. Which answer should be selected?",
+        "choices": [
+          "It is only useful after learning advanced networking topics.",
+          "It describes practical use of Strings and basic I/O in normal Python exercises.",
+          "It means Python programs never produce runtime errors.",
+          "It is not used in beginner-level Python at all."
+        ],
+        "correct_answer": "It describes practical use of Strings and basic I/O in normal Python exercises.",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "Which option best reflects how Programs, semantics, and errors works in Python?",
+        "choices": [
+          "It replaces the need to test or debug your code.",
+          "It describes practical use of Programs, semantics, and errors in normal Python exercises.",
+          "It is not used in beginner-level Python at all.",
+          "It is a syntax rule that applies only to class inheritance."
+        ],
+        "correct_answer": "It describes practical use of Programs, semantics, and errors in normal Python exercises.",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level; stem and correct answer align with that skill, not unrelated trivia.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding (predict output, choose behavior, fix logic) rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading due to sloppy wording.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations; no off-scope advanced frameworks unless appropriate for the placement level.",
+      "set_coherence": "The five questions feel like a coherent block for one tier: difficulty is consistent and slots are not repetitive."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-crafted and assesses the key concepts for the beginner level in Python. Each question is clear and fair, and the distractors are plausible but not misleading. The content is within the scope of Python for Everybody-style foundations, and the questions are coherent and consistent in difficulty.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

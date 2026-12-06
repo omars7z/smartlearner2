@@ -1,0 +1,153 @@
+{
+  "variant_id": "v2_no_antirepetition",
+  "note": "Production prompt minus anti-repetition clauses; expect duplicate stems (D4), lower Set Diversity.",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": "Placement MCQ generator aligned to the selected track's source material. You will receive a rubric_concept in the user message: generate ONE question for THAT concept ONLY. Do NOT introduce concepts, syntax, or ideas from other levels or chapters. Strictly follow the dynamic scope and the ordered rubric_concepts list. For beginner level, avoid advanced framework/system-design topics unless explicitly included in scope. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia.",
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:32:02.700231+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "What does type(x) return when x is assigned as x = None?",
+        "choices": [
+          "int",
+          "str",
+          "NoneType",
+          "float"
+        ],
+        "correct_answer": "NoneType",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the type of the result when you add an integer and a floating-point number in Python, for example, 5 + 3.7?",
+        "choices": [
+          "Always an integer",
+          "Always a floating-point number",
+          "Depends on the magnitude of the numbers",
+          "Depends on the order of the numbers"
+        ],
+        "correct_answer": "Always a floating-point number",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What is the result of the expression (5 > 3) and (2 < 4) or (7 == 5) in Python?",
+        "choices": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "True",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What is the purpose of the 'strip()' function when used with a string variable named 'user_input' in Python?",
+        "choices": [
+          "To remove leading and trailing whitespace from the string",
+          "To convert the string to uppercase",
+          "To split the string into a list of substrings",
+          "To find the length of the string"
+        ],
+        "correct_answer": "To remove leading and trailing whitespace from the string",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to convert a string that contains non-numeric characters to an integer in Python?",
+        "choices": [
+          "It automatically removes the non-numeric characters",
+          "It converts the string to a float instead",
+          "It raises a ValueError with an appropriate error message",
+          "It ignores the non-numeric characters and converts the rest"
+        ],
+        "correct_answer": "It raises a ValueError with an appropriate error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "What does type(x) return when x is assigned as x = None?",
+        "choices": [
+          "int",
+          "str",
+          "NoneType",
+          "float"
+        ],
+        "correct_answer": "NoneType",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the type of the result when you add an integer and a floating-point number in Python, for example, 5 + 3.7?",
+        "choices": [
+          "Always an integer",
+          "Always a floating-point number",
+          "Depends on the magnitude of the numbers",
+          "Depends on the order of the numbers"
+        ],
+        "correct_answer": "Always a floating-point number",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What is the result of the expression (5 > 3) and (2 < 4) or (7 == 5) in Python?",
+        "choices": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "correct_answer": "True",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What is the purpose of the 'strip()' function when used with a string variable named 'user_input' in Python?",
+        "choices": [
+          "To remove leading and trailing whitespace from the string",
+          "To convert the string to uppercase",
+          "To split the string into a list of substrings",
+          "To find the length of the string"
+        ],
+        "correct_answer": "To remove leading and trailing whitespace from the string",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What happens when you try to convert a string that contains non-numeric characters to an integer in Python?",
+        "choices": [
+          "It automatically removes the non-numeric characters",
+          "It converts the string to a float instead",
+          "It raises a ValueError with an appropriate error message",
+          "It ignores the non-numeric characters and converts the rest"
+        ],
+        "correct_answer": "It raises a ValueError with an appropriate error message",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations.",
+      "set_coherence": "The five questions feel like a coherent block for one tier."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-suited for the beginner level of the Python track. Each question clearly tests its rubric concept, and the content fits within the foundations of Python for Everybody. The questions are coherent and consistent in difficulty, making it a fair assessment of the placement level.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

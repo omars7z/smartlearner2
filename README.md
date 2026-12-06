@@ -2,6 +2,37 @@
 
 Full-stack learning app with a **FastAPI** backend (JWT auth, SQLite, Groq-powered agents, RAG over book chunks) and a **React + Vite** frontend.
 
+> **RGDR paper (IEEE TLT):** experiment code, result files and reproduction steps are in
+> [`rgdr/README.md`](rgdr/README.md).
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U([Student]) --> FE[React + Vite frontend]
+    FE -->|REST /api| API[FastAPI routers]
+    API --> ORC[Orchestrator]
+
+    ORC --> GEN[Generator agents<br/>placement · syllabus · lesson · exam · Q&A]
+    GEN --> VAL[Validator agents]
+    VAL -->|pass| ORC
+    VAL -->|fail| FB[Retry or fallback template]
+    FB --> ORC
+
+    GEN --> RAG[RAG service]
+    RAG --> VDB[(FAISS index<br/>book chunks)]
+    GEN --> LLM[LLM client]
+    LLM --> PROV[Groq<br/>Gemini as fallback]
+
+    ORC --> AN[Analytics agent<br/>mastery · weak concepts]
+    ORC --> DB[(SQLite / PostgreSQL)]
+```
+
+The orchestrator runs each content request as a generator → validator pair. Generators
+ground their prompts in retrieved book chunks and the student's state. Validators check
+the output before it is saved and served. Analytics updates mastery and weak concepts,
+which feed back into the next syllabus and lessons.
+
 ## Prerequisites
 
 - **Python** 3.12+ (local backend)

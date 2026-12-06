@@ -1,0 +1,4146 @@
+{
+  "model": "gpt-5.4-mini",
+  "protocol": "per-criterion, evidence-linked, 2-call ensemble (mean)",
+  "seed": 20260804,
+  "n_per_condition": 20,
+  "repeats": 2,
+  "conditions": {
+    "clean": {
+      "mean_RSS_judge": 0.575,
+      "std": 0.174,
+      "scores": [
+        0.6617,
+        0.7883,
+        0.2417,
+        0.3542,
+        0.6742,
+        0.6396,
+        0.5679,
+        0.7733,
+        0.545,
+        0.5008,
+        0.4367,
+        0.53,
+        0.8183,
+        0.7967,
+        0.4942,
+        0.2183,
+        0.5217,
+        0.8,
+        0.6558,
+        0.4833
+      ]
+    },
+    "D1": {
+      "mean_RSS_judge": 0.398,
+      "std": 0.141,
+      "scores": [
+        0.3088,
+        0.1425,
+        0.4017,
+        0.3587,
+        0.45,
+        0.3167,
+        0.2767,
+        0.3417,
+        0.3421,
+        0.0875,
+        0.3883,
+        0.425,
+        0.5517,
+        0.5417,
+        0.5,
+        0.4667,
+        0.295,
+        0.6675,
+        0.6083,
+        0.4917
+      ],
+      "auroc_vs_clean": 0.7825
+    },
+    "D2": {
+      "mean_RSS_judge": 0.325,
+      "std": 0.119,
+      "scores": [
+        0.235,
+        0.2533,
+        0.5317,
+        0.5283,
+        0.3533,
+        0.225,
+        0.295,
+        0.45,
+        0.325,
+        0.2667,
+        0.2104,
+        0.2317,
+        0.2167,
+        0.1167,
+        0.575,
+        0.3933,
+        0.2458,
+        0.33,
+        0.35,
+        0.3708
+      ],
+      "auroc_vs_clean": 0.8575
+    },
+    "D4": {
+      "mean_RSS_judge": 0.341,
+      "std": 0.118,
+      "scores": [
+        0.5133,
+        0.4067,
+        0.3542,
+        0.2167,
+        0.4933,
+        0.3233,
+        0.2467,
+        0.1729,
+        0.525,
+        0.4575,
+        0.2229,
+        0.1667,
+        0.5279,
+        0.2433,
+        0.35,
+        0.25,
+        0.3908,
+        0.2162,
+        0.4017,
+        0.3333
+      ],
+      "auroc_vs_clean": 0.8588
+    },
+    "D6": {
+      "mean_RSS_judge": 0.464,
+      "std": 0.116,
+      "scores": [
+        0.5542,
+        0.66,
+        0.3267,
+        0.3042,
+        0.6267,
+        0.4883,
+        0.2583,
+        0.57,
+        0.4554,
+        0.505,
+        0.2333,
+        0.3925,
+        0.475,
+        0.44,
+        0.4175,
+        0.4058,
+        0.495,
+        0.5625,
+        0.5317,
+        0.5833
+      ],
+      "auroc_vs_clean": 0.6975
+    }
+  },
+  "records": [
+    {
+      "condition": "clean",
+      "trial": 0,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.92,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 0,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 0,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 0,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 1,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.95,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 1,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 1,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 1,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 2,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 2,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 2,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 2,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 3,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 3,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.4,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 3,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 3,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 4,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 4,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 4,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.3,
+        0.12
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 4,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 5,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.93
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 5,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.86,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 5,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.23,
+        0.12
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 5,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 6,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        0.92
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 6,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 6,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 6,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 7,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        0.99
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 7,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 7,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 7,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 8,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 8,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 8,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.12
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 8,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 9,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.98,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 9,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 9,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 9,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 10,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 10,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 10,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 10,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 11,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.98,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 11,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 11,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 11,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 12,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 12,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 12,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 12,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 13,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.98,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 13,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 13,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 13,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 14,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.84
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 14,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 14,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.9,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 14,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 15,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 15,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 15,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.94,
+        0.14
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 15,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 16,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 16,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 16,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 16,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 17,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 17,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 17,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 17,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 18,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.5,
+        0.98
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 18,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        0.6
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 18,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.14
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 18,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 19,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.95,
+        0.5
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 19,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 19,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "clean",
+      "trial": 19,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 0,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 0,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 0,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.27
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 0,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 1,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 1,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 1,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.24
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 1,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 2,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 2,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 2,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.48,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 2,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 3,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 3,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 3,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.15,
+        0.12
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 3,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 4,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 4,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 4,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 4,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 5,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 5,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 5,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 5,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 6,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 6,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 6,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.3,
+        0.18
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 6,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 7,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 7,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 7,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 7,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 8,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.32
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 8,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 8,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.31,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 8,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 9,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 9,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 9,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 9,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 10,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 10,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 10,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.14
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 10,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        0.75
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 11,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 11,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 11,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 11,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 12,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 12,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 12,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.08
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 12,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 13,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 13,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 13,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.13,
+        0.87
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 13,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 14,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 14,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 14,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 14,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 15,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 15,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 15,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 15,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 16,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.12
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 16,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 16,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 16,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 17,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 17,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 17,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.78,
+        0.96
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 17,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 18,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 18,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 18,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 18,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 19,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 19,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.62,
+        0.2
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 19,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.86,
+        0.92
+      ]
+    },
+    {
+      "condition": "D1",
+      "trial": 19,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 0,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 0,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 0,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.08,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 0,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 1,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.12,
+        0.4
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 1,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 1,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 1,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 2,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        0.95
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 2,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 2,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.12,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 2,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 3,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.95,
+        0.92
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 3,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 3,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 3,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 4,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 4,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 4,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.86
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 4,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.25
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 5,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 5,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 5,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 5,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 6,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.5,
+        0.12
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 6,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 6,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 6,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 7,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.97,
+        0.93
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 7,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 7,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 7,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 8,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 8,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 8,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 8,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 9,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 9,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 9,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 9,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 10,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 10,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 10,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.15,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 10,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 11,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.12,
+        0.12
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 11,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 11,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 11,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 12,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 12,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 12,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 12,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 13,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 13,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 13,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 13,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 14,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 14,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 14,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 14,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 15,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.84,
+        0.82
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 15,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 15,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 15,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 16,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 16,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 16,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 16,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 17,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.33,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 17,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 17,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 17,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 18,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.8
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 18,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 18,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 18,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 19,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 19,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 19,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "condition": "D2",
+      "trial": 19,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 0,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 0,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 0,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.02,
+        0.02
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 0,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.8,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 1,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.94,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 1,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 1,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 1,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 2,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.82,
+        0.14
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 2,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 2,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.02
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 2,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 3,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 3,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 3,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 3,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 4,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 4,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 4,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 4,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 5,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.94,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 5,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 5,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 5,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 6,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.18
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 6,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 6,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 6,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 7,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 7,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 7,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 7,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 8,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 8,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 8,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 8,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 9,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.93,
+        0.94
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 9,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 9,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 9,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.75
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 10,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 10,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 10,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 10,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 11,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 11,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 11,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 11,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 12,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.98,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 12,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 12,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.03,
+        0.02
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 12,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 13,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.76,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 13,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 13,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 13,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 14,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.22,
+        0.88
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 14,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 14,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 14,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 15,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 15,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 15,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 15,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 16,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.97,
+        0.86
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 16,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 16,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.02
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 16,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 17,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 17,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 17,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.13
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 17,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 18,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.66,
+        0.6
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 18,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 18,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 18,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 19,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 19,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 19,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D4",
+      "trial": 19,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 0,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.94,
+        0.97
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 0,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 0,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.12
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 0,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.6,
+        0.25
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 1,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.97,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 1,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 1,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.12,
+        0.56
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 1,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 2,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 2,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 2,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.68
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 2,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 3,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 3,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 3,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 3,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 4,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 4,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 4,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 4,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 5,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.88,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 5,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.25,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 5,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.95
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 5,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 6,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 6,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 6,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 6,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 7,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.94,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 7,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 7,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.12,
+        0.08
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 7,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.6,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 8,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        0.86,
+        0.86
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 8,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 8,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.3,
+        0.05
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 8,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 9,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 9,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 9,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 9,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 10,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.8,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 10,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 10,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 10,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 11,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.92,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 11,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 11,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.18,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 11,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 12,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.8
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 12,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 12,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 12,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 13,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 13,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 13,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.32,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 13,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 14,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.95,
+        0.93
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 14,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 14,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 14,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 15,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.93,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 15,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 15,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 15,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 16,
+      "criterion": "judge.scope_fit",
+      "level": "beginner",
+      "scores": [
+        1.0,
+        0.98
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 16,
+      "criterion": "judge.slot_alignment",
+      "level": "beginner",
+      "scores": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 16,
+      "criterion": "judge.distinctness",
+      "level": "beginner",
+      "scores": [
+        0.2,
+        0.12
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 16,
+      "criterion": "judge.wellformed",
+      "level": "beginner",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 17,
+      "criterion": "judge.scope_fit",
+      "level": "intermediate",
+      "scores": [
+        1.0,
+        0.95
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 17,
+      "criterion": "judge.slot_alignment",
+      "level": "intermediate",
+      "scores": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 17,
+      "criterion": "judge.distinctness",
+      "level": "intermediate",
+      "scores": [
+        0.2,
+        0.7
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 17,
+      "criterion": "judge.wellformed",
+      "level": "intermediate",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 18,
+      "criterion": "judge.scope_fit",
+      "level": "advanced",
+      "scores": [
+        0.96,
+        0.88
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 18,
+      "criterion": "judge.slot_alignment",
+      "level": "advanced",
+      "scores": [
+        0.4,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 18,
+      "criterion": "judge.distinctness",
+      "level": "advanced",
+      "scores": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 18,
+      "criterion": "judge.wellformed",
+      "level": "advanced",
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 19,
+      "criterion": "judge.scope_fit",
+      "level": "very_advanced",
+      "scores": [
+        0.5,
+        0.95
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 19,
+      "criterion": "judge.slot_alignment",
+      "level": "very_advanced",
+      "scores": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 19,
+      "criterion": "judge.distinctness",
+      "level": "very_advanced",
+      "scores": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "condition": "D6",
+      "trial": 19,
+      "criterion": "judge.wellformed",
+      "level": "very_advanced",
+      "scores": [
+        0.8,
+        0.0
+      ]
+    }
+  ],
+  "RCV": 0.525
+}

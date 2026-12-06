@@ -1,0 +1,153 @@
+{
+  "variant_id": "v2_no_antirepetition",
+  "note": "Production prompt minus anti-repetition clauses; expect duplicate stems (D4), lower Set Diversity.",
+  "level": "beginner",
+  "question_count": 5,
+  "manifest_path": "<repo>/rgdr/prompt_experiment_manifest.json",
+  "run_validator": true,
+  "system_prompt_override": "Placement MCQ generator aligned to the selected track's source material. You will receive a rubric_concept in the user message: generate ONE question for THAT concept ONLY. Do NOT introduce concepts, syntax, or ideas from other levels or chapters. Strictly follow the dynamic scope and the ordered rubric_concepts list. For beginner level, avoid advanced framework/system-design topics unless explicitly included in scope. Return JSON only: question (string), choices (array of exactly 4 distinct strings), correct_answer (must exactly match one of choices), concept (copy rubric_concept verbatim). Test conceptual understanding, not memorization or trivia.",
+  "user_prompt_template_override": null,
+  "generated_at_utc": "2026-08-04T11:34:49.578762+00:00",
+  "rubric_evaluation_path": "<repo>/backend/experiments/placement_prompts/evaluation_rubric.json",
+  "generation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'name' after the following code is executed: name = 5; name = 'John'?",
+        "choices": [
+          "int",
+          "float",
+          "str",
+          "bool"
+        ],
+        "correct_answer": "str",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the result of the expression 'Hello, ' + 'world!' in Python?",
+        "choices": [
+          "Hello, world!",
+          "Hello, world",
+          "Hello world!",
+          "An error because you cannot add strings"
+        ],
+        "correct_answer": "Hello, world!",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What is the output of the following code when the input is 25: if age < 18: print('Minor') elif age < 65: print('Adult') else: print('Senior')",
+        "choices": [
+          "Minor",
+          "Adult",
+          "Senior",
+          "None of the above"
+        ],
+        "correct_answer": "Adult",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What is the output of the following Python code: greeting = 'Hello, '; name = 'Alice'; print(greeting + name)?",
+        "choices": [
+          "'Hello, Alice'",
+          "'Hello,  Alice'",
+          "Hello, Alice",
+          "Error: undefined variable"
+        ],
+        "correct_answer": "'Hello, Alice'",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What type of error occurs when the Python code is syntactically correct but does not produce the desired output due to a logical mistake?",
+        "choices": [
+          "SyntaxError",
+          "Semantic Error",
+          "Runtime Error",
+          "Logical Error"
+        ],
+        "correct_answer": "Semantic Error",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "generation_error": null,
+  "validation": {
+    "questions": [
+      {
+        "question": "What is the type of the variable 'name' after the following code is executed: name = 5; name = 'John'?",
+        "choices": [
+          "int",
+          "float",
+          "str",
+          "bool"
+        ],
+        "correct_answer": "str",
+        "concept": "Variables, values, and types"
+      },
+      {
+        "question": "What is the result of the expression 'Hello, ' + 'world!' in Python?",
+        "choices": [
+          "Hello, world!",
+          "Hello, world",
+          "Hello world!",
+          "An error because you cannot add strings"
+        ],
+        "correct_answer": "Hello, world!",
+        "concept": "Expressions and operators"
+      },
+      {
+        "question": "What is the output of the following code when the input is 25: if age < 18: print('Minor') elif age < 65: print('Adult') else: print('Senior')",
+        "choices": [
+          "Minor",
+          "Adult",
+          "Senior",
+          "None of the above"
+        ],
+        "correct_answer": "Adult",
+        "concept": "Conditionals"
+      },
+      {
+        "question": "What is the output of the following Python code: greeting = 'Hello, '; name = 'Alice'; print(greeting + name)?",
+        "choices": [
+          "'Hello, Alice'",
+          "'Hello,  Alice'",
+          "Hello, Alice",
+          "Error: undefined variable"
+        ],
+        "correct_answer": "'Hello, Alice'",
+        "concept": "Strings and basic I/O"
+      },
+      {
+        "question": "What type of error occurs when the Python code is syntactically correct but does not produce the desired output due to a logical mistake?",
+        "choices": [
+          "SyntaxError",
+          "Semantic Error",
+          "Runtime Error",
+          "Logical Error"
+        ],
+        "correct_answer": "Semantic Error",
+        "concept": "Programs, semantics, and errors"
+      }
+    ]
+  },
+  "validation_error": null,
+  "rubric_evaluation": {
+    "rubric_title": "Placement MCQ prompt / item quality (PY4E scope)",
+    "scale_max": 5,
+    "scores": {
+      "objective_fit": 5,
+      "understanding_vs_trivia": 5,
+      "clarity_and_fairness": 5,
+      "py4e_scope": 5,
+      "set_coherence": 5
+    },
+    "criterion_notes": {
+      "objective_fit": "Each question clearly tests its rubric concept for this level.",
+      "understanding_vs_trivia": "Questions reward conceptual understanding rather than memorizing obscure facts.",
+      "clarity_and_fairness": "Stem is unambiguous at this level; distractors are plausible but not misleading.",
+      "py4e_scope": "Content fits Python for Everybody-style foundations.",
+      "set_coherence": "The five questions feel like a coherent block for this tier."
+    },
+    "overall_average": 5.0,
+    "set_summary": "This set of questions is well-designed for a beginner's placement test, with clear and fair questions that test conceptual understanding. The content is consistent with Python for Everybody-style foundations, and the questions are coherent and not repetitive.",
+    "evaluator_model": "llama-3.1-8b-instant"
+  }
+}

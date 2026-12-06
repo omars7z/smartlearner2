@@ -1,0 +1,79 @@
+{
+  "track": "deep_learning",
+  "seed": 20260804,
+  "n": 200,
+  "tau": 1.75,
+  "corpus_chunks": 153,
+  "calibration": {
+    "auroc_units_cross_domain": 1.0,
+    "auroc_units_in_domain": 0.995,
+    "balanced_acc_cross": 0.9963,
+    "grounded_mean": 3.4,
+    "cross_domain_mean": 1.003,
+    "in_domain_mean": 1.249,
+    "n": 400
+  },
+  "false_positives": {
+    "B1": 0.0,
+    "B2": 0.0,
+    "Bprod": 0.0,
+    "B3": 0.0
+  },
+  "clean_means": {
+    "GF": 0.997,
+    "SD": 0.702,
+    "AA": 1.0
+  },
+  "detection": {
+    "D2": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 1.0,
+      "B3": 1.0
+    },
+    "D3x": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 0.0,
+      "B3": 1.0
+    },
+    "D3i": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 0.0,
+      "B3": 1.0
+    },
+    "D4": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 0.0,
+      "B3": 1.0
+    },
+    "D5": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 0.0,
+      "B3": 1.0
+    },
+    "D5inv": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "Bprod": 0.0,
+      "B3": 1.0
+    },
+    "D6": {
+      "B1": 1.0,
+      "B2": 1.0,
+      "Bprod": 1.0,
+      "B3": 1.0
+    }
+  },
+  "metric_auroc": {
+    "D3x": 1.0,
+    "D3i": 1.0,
+    "D4": 1.0,
+    "D5": 1.0,
+    "D5inv": 1.0
+  },
+  "note": "D1 (forbidden-term scope violation) is not applicable: the deep_learning track ships no forbidden-term lists."
+}

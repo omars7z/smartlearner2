@@ -1,0 +1,344 @@
+{
+  "seed": 20260804,
+  "n_per_condition": 200,
+  "tau": 1.9,
+  "compiler_model": "gpt-5.4-mini",
+  "compiler_repeats": 3,
+  "rubric_source": "prompt_rubrics.json",
+  "criteria_per_instance": {
+    "questions|beginner": 12,
+    "questions|intermediate": 10,
+    "questions|advanced": 10,
+    "questions|very_advanced": 10,
+    "lesson|beginner": 17,
+    "lesson|intermediate": 13,
+    "lesson|advanced": 16,
+    "lesson|very_advanced": 13,
+    "syllabus|beginner": 27,
+    "syllabus|intermediate": 13,
+    "syllabus|advanced": 19,
+    "syllabus|very_advanced": 24
+  },
+  "unbindable_requests": {
+    "exact_duplicate_stems": 3,
+    "corpus_support_threshold": 2,
+    "requires_code_block": 4,
+    "weak_concept_above_baseline": 2
+  },
+  "detection": {
+    "D1": {
+      "0.25": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 0.3333,
+        "B5cal": 0.0,
+        "B5orc": 0.6667,
+        "n": 150
+      },
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 0.3333,
+        "B5cal": 0.0,
+        "B5orc": 0.6667,
+        "n": 150
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 0.3333,
+        "B5cal": 0.0,
+        "B5orc": 0.6667,
+        "n": 150
+      }
+    },
+    "D2": {
+      "0.25": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 1.0,
+        "B5cal": 1.0,
+        "B5orc": 1.0,
+        "n": 200
+      },
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 1.0,
+        "B5cal": 1.0,
+        "B5orc": 1.0,
+        "n": 200
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 1.0,
+        "B5cal": 1.0,
+        "B5orc": 1.0,
+        "n": 200
+      }
+    },
+    "D3x": {
+      "0.25": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 0.985,
+        "B5": 0.75,
+        "B5cal": 0.02,
+        "B5orc": 0.02,
+        "n": 200
+      },
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.76,
+        "B5cal": 0.045,
+        "B5orc": 0.045,
+        "n": 200
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.775,
+        "B5cal": 0.13,
+        "B5orc": 0.13,
+        "n": 200
+      }
+    },
+    "D3i": {
+      "0.25": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 0.87,
+        "B5": 0.75,
+        "B5cal": 0.03,
+        "B5orc": 0.03,
+        "n": 200
+      },
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.755,
+        "B5cal": 0.035,
+        "B5orc": 0.035,
+        "n": 200
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.78,
+        "B5cal": 0.185,
+        "B5orc": 0.185,
+        "n": 200
+      }
+    },
+    "D4": {
+      "0.25": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.995,
+        "B5cal": 0.88,
+        "B5orc": 0.88,
+        "n": 200
+      },
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.995,
+        "B5cal": 0.88,
+        "B5orc": 0.88,
+        "n": 200
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 1.0,
+        "B5cal": 1.0,
+        "B5orc": 1.0,
+        "n": 200
+      }
+    },
+    "D5": {
+      "0.5": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.25,
+        "B5cal": 0.0,
+        "B5orc": 0.5,
+        "n": 200
+      },
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.25,
+        "B5cal": 0.0,
+        "B5orc": 0.5,
+        "n": 200
+      }
+    },
+    "D5inv": {
+      "1.0": {
+        "B1": 0.0,
+        "B2": 0.0,
+        "Bprod": 0.0,
+        "B3": 1.0,
+        "B5": 0.19,
+        "B5cal": 0.0,
+        "B5orc": 0.5,
+        "n": 200
+      }
+    },
+    "D6": {
+      "1.0": {
+        "B1": 1.0,
+        "B2": 1.0,
+        "Bprod": 1.0,
+        "B3": 1.0,
+        "B5": 1.0,
+        "B5cal": 1.0,
+        "B5orc": 1.0,
+        "n": 200
+      }
+    }
+  },
+  "false_positives": {
+    "B1": 0.0,
+    "B2": 0.0,
+    "Bprod": 0.0,
+    "B3": 0.0,
+    "B5": 0.75,
+    "B5cal": 0.0,
+    "B5orc": 0.0
+  },
+  "identity_check": {
+    "checked": true,
+    "cells_verified": 19,
+    "mismatches": []
+  },
+  "calibration": {
+    "compiled_criteria_total": 184,
+    "disabled_on_clean": [
+      "lesson|required_substring|c11",
+      "lesson|required_substring|c12",
+      "lesson|required_substring|c7",
+      "lesson|required_substring|continue_from_prior_part",
+      "lesson|required_substring|continuity_for_later_part",
+      "lesson|required_substring|include_check_understanding",
+      "lesson|required_substring|single_sublesson_slice",
+      "questions|forbidden_terms|placement_level",
+      "questions|forbidden_terms|scope",
+      "syllabus|min_lessons_per_concept|chapter_min_lessons"
+    ],
+    "disabled_count": 10,
+    "clean_fire_counts": {
+      "lesson|required_substring|continuity_for_later_part": 50,
+      "lesson|required_substring|include_check_understanding": 50,
+      "syllabus|min_lessons_per_concept|chapter_min_lessons": 45,
+      "questions|forbidden_terms|placement_level": 50,
+      "lesson|required_substring|single_sublesson_slice": 50,
+      "lesson|required_substring|continue_from_prior_part": 50,
+      "lesson|required_substring|c7": 50,
+      "lesson|required_substring|c11": 50,
+      "lesson|required_substring|c12": 46,
+      "questions|forbidden_terms|scope": 45
+    }
+  },
+  "operator_coverage": {
+    "questions": {
+      "required_concept_sequence": 12,
+      "weak_concept_present": 9,
+      "schema_contract": 12,
+      "stem_similarity_cap": 11,
+      "min_lessons_per_concept": 6,
+      "corpus_support_threshold": 2,
+      "required_substring": 4,
+      "banned_topics": 12,
+      "forbidden_terms": 10,
+      "exact_duplicate_stems": 9,
+      "min_word_count": 11,
+      "weak_concept_min_count": 3,
+      "weak_concept_above_baseline": 1,
+      "min_stem_length": 3
+    },
+    "lesson": {
+      "requires_code_block": 12,
+      "weak_concept_present": 12,
+      "schema_contract": 9,
+      "required_substring": 12,
+      "banned_topics": 11,
+      "weak_concept_min_count": 12,
+      "min_word_count": 12,
+      "exact_duplicate_stems": 4,
+      "forbidden_terms": 8,
+      "required_concept_sequence": 1
+    },
+    "syllabus": {
+      "required_concept_sequence": 12,
+      "weak_concept_present": 12,
+      "min_lessons_per_concept": 12,
+      "required_substring": 12,
+      "forbidden_terms": 12,
+      "weak_concept_min_count": 7,
+      "min_word_count": 7,
+      "requires_code_block": 1,
+      "schema_contract": 9,
+      "corpus_support_threshold": 1,
+      "banned_topics": 7,
+      "weak_concept_above_baseline": 5
+    }
+  },
+  "fire_attribution_diagnostic": {
+    "D1": {},
+    "D3i": {
+      "lesson|min_word_count|c4": 10,
+      "lesson|min_word_count|length": 6,
+      "lesson|min_word_count|word_count_within_range": 8,
+      "lesson|min_word_count|word_count_range": 10
+    },
+    "D3x": {
+      "lesson|min_word_count|c4": 9,
+      "lesson|min_word_count|length": 4,
+      "lesson|min_word_count|word_count_range": 13,
+      "lesson|min_word_count|word_count_within_range": 9
+    },
+    "D5": {},
+    "D5inv": {}
+  },
+  "stability": {
+    "instances": 12,
+    "identical_operator_sets": 0,
+    "identical_operators_and_parameters": 0
+  }
+}

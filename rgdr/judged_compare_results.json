@@ -1,0 +1,147 @@
+{
+  "bootstrap_reps": 10000,
+  "seed": 20260804,
+  "arms": {
+    "per_criterion": {
+      "file": "judged_partition_results.json",
+      "model": "gpt-5.4-mini",
+      "protocol": "per-criterion, evidence-linked",
+      "n_per_condition": 20,
+      "calls_per_artifact": 4,
+      "clean_mean": 0.615,
+      "conditions": {
+        "D1": {
+          "auroc": 0.9187,
+          "ci95": [
+            0.818,
+            0.989
+          ],
+          "tie_fraction": 0.0075
+        },
+        "D2": {
+          "auroc": 0.8862,
+          "ci95": [
+            0.772,
+            0.971
+          ],
+          "tie_fraction": 0.0075
+        },
+        "D4": {
+          "auroc": 0.91,
+          "ci95": [
+            0.805,
+            0.985
+          ],
+          "tie_fraction": 0.01
+        },
+        "D6": {
+          "auroc": 0.6775,
+          "ci95": [
+            0.5,
+            0.835
+          ],
+          "tie_fraction": 0.005
+        }
+      }
+    },
+    "holistic_single": {
+      "file": "judged_holistic_control.json",
+      "model": "gpt-5.4-mini",
+      "protocol": "holistic, single call, no evidence",
+      "n_per_condition": 20,
+      "calls_per_artifact": 1,
+      "clean_mean": 0.194,
+      "conditions": {
+        "D1": {
+          "auroc": 0.4025,
+          "ci95": [
+            0.233,
+            0.589
+          ],
+          "tie_fraction": 0.085
+        },
+        "D2": {
+          "auroc": 0.5,
+          "ci95": [
+            0.319,
+            0.677
+          ],
+          "tie_fraction": 0.08
+        },
+        "D4": {
+          "auroc": 0.7612,
+          "ci95": [
+            0.605,
+            0.899
+          ],
+          "tie_fraction": 0.0925
+        },
+        "D6": {
+          "auroc": 0.5775,
+          "ci95": [
+            0.394,
+            0.748
+          ],
+          "tie_fraction": 0.105
+        }
+      }
+    },
+    "holistic_ensemble": {
+      "file": "judged_holistic_ensemble.json",
+      "model": "gpt-5.4-mini",
+      "protocol": "holistic, no evidence, 2-call ensemble (mean)",
+      "n_per_condition": 20,
+      "calls_per_artifact": 2,
+      "clean_mean": 0.191,
+      "conditions": {
+        "D1": {
+          "auroc": 0.3038,
+          "ci95": [
+            0.15,
+            0.485
+          ],
+          "tie_fraction": 0.0225
+        },
+        "D2": {
+          "auroc": 0.41,
+          "ci95": [
+            0.236,
+            0.596
+          ],
+          "tie_fraction": 0.025
+        },
+        "D4": {
+          "auroc": 0.7375,
+          "ci95": [
+            0.574,
+            0.88
+          ],
+          "tie_fraction": 0.035
+        },
+        "D6": {
+          "auroc": 0.4975,
+          "ci95": [
+            0.311,
+            0.682
+          ],
+          "tie_fraction": 0.025
+        }
+      },
+      "RCV": 0.16
+    }
+  },
+  "delta_per_criterion_minus": {
+    "holistic_single": {
+      "D1": 0.516,
+      "D2": 0.386,
+      "D4": 0.149,
+      "D6": 0.1
+    },
+    "holistic_ensemble": {
+      "D1": 0.615,
+      "D2": 0.476,
+      "D4": 0.172,
+      "D6": 0.18
+    }
+  }
+}
